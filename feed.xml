@@ -1,216 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://blog.qudange.top">
-    <title>阿曲的荒原</title>
-    <link href="https://blog.qudange.top/feed.xml" rel="self" />
-    <link href="https://blog.qudange.top" />
-    <updated>2026-01-17T05:44:53Z</updated>
-    <id>https://blog.qudange.top</id>
-        <entry>
-            <title>
-                microblog
-                
-            </title>
-            <updated>2026-01-10T19:53:00.000Z</updated>
-            <id>https://blog.qudange.top/microblog/</id>
-            <content type="html">
-                &lt;style&gt;:root{--bg-color:#f5f7fa;--card-bg:#ffffff;--text-primary:#333333;--text-secondary:#666666;--accent-color:#007bff;--border-radius:12px;--box-shadow:0 2px 8px rgba(0,0,0,0.05)}@media(prefers-color-scheme:dark){:root{--bg-color:#1e1e1e;--card-bg:#2d2d2d;--text-primary:#e0e0e0;--text-secondary:#aaaaaa;--box-shadow:0 2px 8px rgba(0,0,0,0.2)}}body.theme-dark{--bg-color:#1e1e1e;--card-bg:#2d2d2d;--text-primary:#e0e0e0;--text-secondary:#aaaaaa;--box-shadow:0 2px 8px rgba(0,0,0,0.2)}.markdown-preview-view{padding:0!important}.timeline{max-width:600px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:20px;padding-top:20px}.header{text-align:center;margin-bottom:20px}.header h1{margin:0;font-size:1.5rem;border-bottom:none!important}.header p{color:var(--text-secondary);font-size:0.9rem}.memo-card{background-color:var(--card-bg);border-radius:var(--border-radius);padding:16px;box-shadow:var(--box-shadow);display:flex;gap:12px;transition:transform .2s;border:1px solid rgba(128,128,128,0.1)}.memo-card:hover{transform:translateY(-2px)}.avatar{width:40px;height:40px;border-radius:50%;background-color:#ddd;flex-shrink:0;overflow:hidden}.avatar img{width:100%;height:100%;object-fit:cover;margin:0!important;display:block}.content-area{flex:1}.meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.author{font-weight:600;font-size:.95rem}.time{color:var(--text-secondary);font-size:.8rem}.text{line-height:1.6;margin-bottom:12px;white-space:pre-wrap}.text a{color:var(--accent-color);text-decoration:none}.text .tag{color:var(--accent-color);background-color:rgba(0,123,255,0.1);padding:2px 6px;border-radius:4px;font-size:.85rem}.images-grid{display:flex;flex-direction:column;gap:12px;margin-top:12px}.image-item{border-radius:8px;overflow:hidden;background-color:#eee}.image-item img{width:100%;height:auto;object-fit:contain;margin:0!important;display:block;max-height:500px}&lt;/style&gt;
+  <title>阿曲的荒原</title>
+  <link href="https://blog.qudange.top/feed.xml" rel="self"/>
+  <link href="https://blog.qudange.top"/>
+  <updated>2026-12-23T12:44:43Z</updated>
+  <id>https://blog.qudange.top</id><entry>
+    <title>microblog</title>
+    <updated>2026-01-10T19:53:00.000Z</updated>
+    <id>https://blog.qudange.top/microblog/</id>
+    <content type="html">&lt;style&gt;:root{--bg-color:#f5f7fa;--card-bg:#ffffff;--text-primary:#333333;--text-secondary:#666666;--accent-color:#007bff;--border-radius:12px;--box-shadow:0 2px 8px rgba(0,0,0,0.05)}@media(prefers-color-scheme:dark){:root{--bg-color:#1e1e1e;--card-bg:#2d2d2d;--text-primary:#e0e0e0;--text-secondary:#aaaaaa;--box-shadow:0 2px 8px rgba(0,0,0,0.2)}}body.theme-dark{--bg-color:#1e1e1e;--card-bg:#2d2d2d;--text-primary:#e0e0e0;--text-secondary:#aaaaaa;--box-shadow:0 2px 8px rgba(0,0,0,0.2)}.markdown-preview-view{padding:0!important}.timeline{max-width:600px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:20px;padding-top:20px}.header{text-align:center;margin-bottom:20px}.header h1{margin:0;font-size:1.5rem;border-bottom:none!important}.header p{color:var(--text-secondary);font-size:0.9rem}.memo-card{background-color:var(--card-bg);border-radius:var(--border-radius);padding:16px;box-shadow:var(--box-shadow);display:flex;gap:12px;transition:transform .2s;border:1px solid rgba(128,128,128,0.1)}.memo-card:hover{transform:translateY(-2px)}.avatar{width:40px;height:40px;border-radius:50%;background-color:#ddd;flex-shrink:0;overflow:hidden}.avatar img{width:100%;height:100%;object-fit:cover;margin:0!important;display:block}.content-area{flex:1}.meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.author{font-weight:600;font-size:.95rem}.time{color:var(--text-secondary);font-size:.8rem}.text{line-height:1.6;margin-bottom:12px;white-space:pre-wrap}.text a{color:var(--accent-color);text-decoration:none}.text .tag{color:var(--accent-color);background-color:rgba(0,123,255,0.1);padding:2px 6px;border-radius:4px;font-size:.85rem}.images-grid{display:flex;flex-direction:column;gap:12px;margin-top:12px}.image-item{border-radius:8px;overflow:hidden;background-color:#eee}.image-item img{width:100%;height:auto;object-fit:contain;margin:0!important;display:block;max-height:500px}&lt;/style&gt;
 &lt;!-- No newlines between HTML tags to prevent broken layout in some renderers --&gt;
 &lt;div class=&quot;timeline&quot;&gt;&lt;div class=&quot;header&quot;&gt;&lt;p&gt;Generated by &lt;a href=&quot;https://github.com/dangehub/vaultmate&quot;&gt;MD Bro&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;memo-card&quot;&gt;&lt;div class=&quot;avatar&quot;&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/microblog/%E5%9C%86%E8%A7%92%E5%A4%B4%E5%83%8F.png&quot; alt=&quot;Avatar&quot; /&gt;&lt;/div&gt;&lt;div class=&quot;content-area&quot;&gt;&lt;div class=&quot;meta&quot;&gt;&lt;span class=&quot;author&quot;&gt;曲淡歌&lt;/span&gt;&lt;span class=&quot;time&quot;&gt;2026-01-10 19:53&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;text&quot;&gt;[[软件开发]] 最近在开发 [[MD Bro]], 其实已经能部分替代掉我的 WordPress 博客了，但它有几个问题。&lt;br /&gt;&lt;br /&gt;第一是我用它来收集各平台的 RSS，如果要替代这个功能，我还要写个服务端。&lt;br /&gt;第二个就是 WordPress 是有评论功能的。如果我现在想在 MD 这边实现的话，可能要使用一套新的工作流，能把GitHub 的评论给转到笔记里，以callout的形式来实现，还是稍微有点复杂。&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;memo-card&quot;&gt;&lt;div class=&quot;avatar&quot;&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/microblog/%E5%9C%86%E8%A7%92%E5%A4%B4%E5%83%8F.png&quot; alt=&quot;Avatar&quot; /&gt;&lt;/div&gt;&lt;div class=&quot;content-area&quot;&gt;&lt;div class=&quot;meta&quot;&gt;&lt;span class=&quot;author&quot;&gt;曲淡歌&lt;/span&gt;&lt;span class=&quot;time&quot;&gt;2026-01-10 19:06&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;text&quot;&gt;再次测试图片能力&lt;/div&gt;&lt;div class=&quot;images-grid&quot;&gt;&lt;div class=&quot;image-item&quot;&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/microblog/attachment_20260110_190622.webp&quot; alt=&quot;attachment_20260110_190622.webp&quot; loading=&quot;lazy&quot; /&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;memo-card&quot;&gt;&lt;div class=&quot;avatar&quot;&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/microblog/%E5%9C%86%E8%A7%92%E5%A4%B4%E5%83%8F.png&quot; alt=&quot;Avatar&quot; /&gt;&lt;/div&gt;&lt;div class=&quot;content-area&quot;&gt;&lt;div class=&quot;meta&quot;&gt;&lt;span class=&quot;author&quot;&gt;曲淡歌&lt;/span&gt;&lt;span class=&quot;time&quot;&gt;2026-01-10 15:24&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;text&quot;&gt;测试 memos 插入图片&lt;/div&gt;&lt;div class=&quot;images-grid&quot;&gt;&lt;div class=&quot;image-item&quot;&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/microblog/attachment_20260110_152416.jpg&quot; alt=&quot;attachment_20260110_152416.jpg&quot; loading=&quot;lazy&quot; /&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/microblog/" />
-        </entry>
-        <entry>
-            <title>
-                README
-                
-            </title>
-            <updated>2025-10-03T17:33:00.000Z</updated>
-            <id>https://blog.qudange.top/</id>
-            <content type="html">
-                &lt;h1 id=&quot;十分冷淡存知己 一曲微茫度余生&quot; tabindex=&quot;-1&quot;&gt;十分冷淡存知己 一曲微茫度余生&lt;/h1&gt;
-&lt;p&gt;你好，欢迎来到独属于我的罅隙。&lt;/p&gt;
-&lt;p&gt;我是一个重度笔记爱好者，从早期的印象笔记，到后来换用 onenote、notability、goodnotes、思源笔记、为知笔记、notion、obsidian……&lt;/p&gt;
-&lt;p&gt;最后我选择长期使用 obsidian，从 21 年到现在，也积累了上千条笔记了。我并不觉得我的笔记做的有多好，但是做笔记让我感觉快乐。&lt;/p&gt;
-&lt;p&gt;在探索笔记组织方式的过程中，我也产生了很多疑惑，感谢互联网上先驱者们的无私分享，因此我也在这里分享我自己的经验，如果能帮到茫茫人海中的你就最好了。&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;[!如果你想说点什么]&lt;br /&gt;
-本博客支持评论功能，浏览至网页最下方时懒加载（此主页除外），欢迎留言。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h1 id=&quot;在哪能找到我&quot; tabindex=&quot;-1&quot;&gt;在哪能找到我&lt;/h1&gt;
-&lt;ul&gt;
-&lt;li&gt;在 Vercel 查看我的博客（中国大陆网络可正常访问）：&lt;a href=&quot;https://blog.qudange.top/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;blog.qudange.top&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;在 Github page 上查看我的博客：&lt;a href=&quot;https://dangehub.github.io/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;dangehub.github.io&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;使用 RSS 关注我的博客：&lt;a href=&quot;https://blog.qudange.top/feed.xml&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;blog.qudange.top/feed.xml&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;使用 follow 关注我的博客：&lt;a href=&quot;https://app.follow.is/share/feeds/105271225522095104&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;app.follow.is/share/feeds/105271225522095104&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;我还运营着以下平台&quot; tabindex=&quot;-1&quot;&gt;我还运营着以下平台&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Bilibili&lt;/strong&gt;：&lt;a href=&quot;https://space.bilibili.com/479855734&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;三花猫曲奇&lt;/a&gt;&lt;br /&gt;
-我会在这里分享我的个人知识管理总结，视频和文字是一种截然不同的体验，或许你可以来看看。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;小红书&lt;/strong&gt;：&lt;a href=&quot;https://www.xiaohongshu.com/user/profile/677e4a0d000000000403fb35&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;曲淡歌 - 小红书&lt;/a&gt;&lt;/p&gt;
-&lt;h2 id=&quot;联系方式&quot; tabindex=&quot;-1&quot;&gt;联系方式&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;邮箱&lt;/strong&gt;：&lt;code&gt;wanyy314@foxmail.com&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;Discord：&lt;code&gt;qudange&lt;/code&gt;&lt;/p&gt;
-&lt;h2 id=&quot;个人微博&quot; tabindex=&quot;-1&quot;&gt;个人微博&lt;/h2&gt;
-&lt;p&gt;Mastodon、Misskey 等兼容联邦宇宙的平台关注 &lt;code&gt;qudange@blogs.qudange.top&lt;/code&gt;&lt;/p&gt;
-&lt;h1 id=&quot;文章时间轴&quot; tabindex=&quot;-1&quot;&gt;文章时间轴&lt;/h1&gt;
-&lt;p&gt;此时间轴用 &lt;code&gt;dataview&lt;/code&gt; 自动生成：&lt;/p&gt;
-&lt;table class=&quot;block-language-dataview&quot;&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;标题&lt;/th&gt;
-&lt;th&gt;发布时间&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/llm-reverse-interview/&quot;&gt;治疗“不会提问”：试试让AI“反向采访”你&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2026-01-13&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/vivaldi-discord-hotkey-issue/&quot;&gt;解决vivaldi浏览器Crtl+E无法在Discord中唤出面板的问题&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-12-31&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/I-modded-Anchor-Link-Display-Text/&quot;&gt;解决“Obsidian wiki链接采用相对路径模式时会显示冗长的相对路径”的问题&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-12-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/save-my-synology/&quot;&gt;黑群晖意外移除SSD读写缓存后开机，导致raid1存储空间损毁的挽救记录&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-11-07&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/tasker-ai-summery-bilibili/&quot;&gt;如何在安卓设备上用tasker实现ai总结b站视频（ios同理）&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-11-07&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/%E5%AE%89%E5%8D%93%E5%85%9A%E7%8B%82%E5%96%9C%EF%BC%81%E5%BC%80%E6%BA%90%E8%AF%AD%E9%9F%B3%E8%BE%93%E5%85%A5%E6%B3%95%E3%80%8C%E8%A8%80%E7%8A%80%E9%94%AE%E7%9B%98%E3%80%8D%EF%BC%9ARime%20%E7%94%A8%E6%88%B7%E7%BB%88%E4%BA%8E%E4%B8%8D%E7%94%A8%E6%9D%A5%E5%9B%9E%E5%88%87%E8%BE%93%E5%85%A5%E6%B3%95%E4%BA%86/&quot;&gt;安卓党狂喜！开源语音输入法「言犀键盘」：Rime 用户终于不用来回切输入法了&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-10-29&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/%E5%9C%A8%E7%A7%BB%E5%8A%A8%E7%AB%AF%E8%AE%BE%E5%A4%87%E4%B8%8A%E7%AE%A1%E7%90%86Obsidian%E5%BE%85%E5%8A%9E%E5%92%8C%E5%A4%87%E5%BF%98%E7%9A%84%E6%96%B9%E6%B3%95%E6%8E%A2%E8%AE%A8/&quot;&gt;在移动端设备上管理Obsidian待办和备忘的方法探讨&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-10-07&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/Thino%E4%B8%8EMac%E8%BD%AF%E4%BB%B6popclip%E8%81%94%E5%8A%A8-%E5%AE%9E%E7%8E%B0%E7%B3%BB%E7%BB%9F%E7%BA%A7%E5%85%A8%E5%B1%80%E5%88%92%E8%AF%8D%E6%91%98%E5%BD%95/&quot;&gt;Thino与Mac软件popclip联动-实现系统级全局划词摘录&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-10-06&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/obsidian%E6%8A%80%E5%B7%A7%E4%B9%8B%E7%94%A8maoxian%E6%8F%92%E4%BB%B6%E5%89%AA%E8%97%8F%E7%BD%91%E7%BB%9C%E6%96%87%E7%AB%A0%EF%BC%8C%E5%90%8C%E6%97%B6%E6%8A%8A%E5%9B%BE%E7%89%87%E4%B8%8B%E8%BD%BD%E5%88%B0%E6%9C%AC%E5%9C%B0/&quot;&gt;obsidian技巧之用maoxian插件剪藏网络文章，同时把图片下载到本地&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-10-05&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/%E6%8A%8AObsidian%E5%8F%91%E5%B8%83%E4%B8%BA%E7%BD%91%E9%A1%B5%E7%9A%84%E5%90%84%E7%A7%8D%E6%96%B9%E5%BC%8F%E6%8E%A2%E7%B4%A2/&quot;&gt;把Obsidian发布为网页的各种方式探索&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-10-05&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;可更新模板的模板插件，Blueprint&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-10-05&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/%E8%87%AA%E6%89%98%E7%AE%A1%E6%8A%98%E8%85%BE/%E7%94%A8n8n%E5%AE%9E%E7%8E%B0%E5%8F%8D%E6%80%9D%E7%BF%BB%E8%AF%91/&quot;&gt;用n8n实现反思翻译&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-10-05&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/%E8%BF%88%E5%90%91%E7%88%B1%E6%8A%98%E8%85%BE%E7%9A%84geek%E7%9A%84%E7%AC%AC%E4%B8%80%E6%AD%A5%E2%80%94%E2%80%94%E5%AD%A6%E4%BC%9A%E6%8F%90%E9%97%AE%E3%80%81%E5%AD%A6%E4%BC%9A%E6%9F%A5%E8%B5%84%E6%96%99/&quot;&gt;迈向爱折腾的geek的第一步——学会提问、学会查资料&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-10-03&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/%E8%BE%B9%E7%9C%8B%E8%A7%86%E9%A2%91%E8%BE%B9%E5%81%9AObsidian%E7%AC%94%E8%AE%B0%EF%BC%8C%E8%AF%95%E8%AF%95HoverNotes/&quot;&gt;边看视频边做Obsidian笔记，试试HoverNotes&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-10-03&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%88%B6%E4%BD%9C/%E5%8F%A3%E6%92%AD%E5%89%AA%E8%BE%91%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8E%A2%E7%B4%A2/&quot;&gt;口播剪辑工作流探索&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-04-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;优化macOS的触摸板体验&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-04-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/%E7%94%A8%E5%8F%8D%E6%80%9D%E7%BF%BB%E8%AF%91%E6%B3%95%E6%8F%90%E5%8D%87%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E7%BF%BB%E8%AF%91%E7%9A%84%E8%B4%A8%E9%87%8F/&quot;&gt;用反思翻译法提升大语言模型翻译的质量&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-04-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/Obsidian%E8%BD%BB%E9%87%8F%E7%BA%A7PPT%E6%95%99%E7%A8%8B/&quot;&gt;Obsidian轻量级PPT教程&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-04-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/%E8%AE%A9Obsidian%E7%9A%84%E5%85%89%E6%A0%87%E4%B8%9D%E6%BB%91%E7%A7%BB%E5%8A%A8/&quot;&gt;让Obsidian的光标丝滑移动&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-04-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/nonlinear-output/&quot;&gt;一键把excalidraw的头脑风暴输出为线性文章&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-04-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/%E7%94%A8css%E8%AE%A9obsidian%E4%B8%AD%E7%9A%84%E6%89%AB%E6%8F%8F%E9%BB%91%E7%99%BD%E6%96%87%E6%A1%A3%E8%9E%8D%E5%85%A5%E7%AC%94%E8%AE%B0%E8%83%8C%E6%99%AF/&quot;&gt;用css让obsidian中的扫描黑白文档融入笔记背景&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-04-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/ollama%E7%A6%BB%E7%BA%BF%E8%BF%90%E8%A1%8CAI%E6%A8%A1%E5%9E%8B-%E5%8F%8D%E6%80%9D%E7%BF%BB%E8%AF%91%E6%B3%95-%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%BF%BB%E8%AF%91-%E5%85%8D%E8%B4%B9%E5%8F%88%E5%A5%BD%E7%94%A8%E7%9A%84%E7%BF%BB%E8%AF%91/&quot;&gt;ollama离线运行AI模型-反思翻译法-沉浸式翻译-免费又好用的翻译&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-04-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/Obsidian%E6%8F%92%E4%BB%B6%E6%B5%8B%E8%AF%84/Obsidian%E6%8F%92%E4%BB%B6%E6%B5%8B%E8%AF%84-i18n-%E6%B1%89%E5%8C%96%E6%8F%92%E4%BB%B6%E3%80%81%E7%BF%BB%E8%AF%91%E8%AF%8D%E5%85%B8%E7%BC%96%E8%BE%91%E5%99%A8%E3%80%81%E4%BA%91%E7%AB%AF%E5%85%B1%E4%BA%AB%E8%AF%8D%E5%85%B8%E3%80%81%E5%86%85%E7%BD%AE%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%BF%BB%E8%AF%91/&quot;&gt;Obsidian插件测评-i18n-汉化插件、翻译词典编辑器、云端共享词典、内置沉浸式翻译&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-04-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/%E6%88%91%E7%BB%B4%E6%8A%A4%E4%BA%86%E4%B8%80%E4%B8%AAobsidian%E7%A4%BA%E4%BE%8B%E5%BA%93%EF%BC%8C%E5%88%86%E4%BA%AB%E4%BA%86%E6%88%91%E7%9A%84obsidian%E5%B7%A5%E4%BD%9C%E6%B5%81/&quot;&gt;我维护了一个obsidian示例库，分享了我的obsidian工作流&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-04-18&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/%E8%87%AA%E6%89%98%E7%AE%A1%E6%8A%98%E8%85%BE/%E5%9C%A8wordpress%E9%80%9A%E8%BF%87RSS%E6%9D%A5%E5%A4%87%E4%BB%BD%E4%BB%BB%E4%BD%95%E5%B9%B3%E5%8F%B0%E7%9A%84%E4%BF%A1%E6%81%AF%EF%BC%8C%E6%89%93%E9%80%A0%E4%B8%AA%E4%BA%BA%E5%AA%92%E4%BD%93%E6%9E%A2%E7%BA%BD/&quot;&gt;在wordpress通过RSS来备份任何平台的信息，打造个人媒体枢纽&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-03-08&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/%E8%87%AA%E6%89%98%E7%AE%A1%E6%8A%98%E8%85%BE/%E5%AF%86%E7%A0%81%E7%AE%A1%E7%90%86%E5%99%A8%EF%BC%9A%E4%BB%8Ebitwarden%E8%BF%81%E7%A7%BB%E5%88%B0keepass/&quot;&gt;密码管理器：从bitwarden迁移到keepass&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-03-08&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/%E8%87%AA%E6%89%98%E7%AE%A1%E6%8A%98%E8%85%BE/follow%E8%AE%A4%E8%AF%81%E6%96%87%E4%BB%B6/&quot;&gt;follow认证文件&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-03-08&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;如何在在多个邮箱里阅读外语邮件？最好的电子邮件聚合客户端thunderbird+最好的翻译软件沉浸式翻译&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-03-08&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/Obsidian%E6%8F%92%E4%BB%B6%E6%B5%8B%E8%AF%84/Obsidian%E6%8F%92%E4%BB%B6%E6%B5%8B%E8%AF%84-BetterPluginsManager-%E6%8F%92%E4%BB%B6%E5%88%86%E7%BB%84%E3%80%81%E6%A0%87%E7%AD%BE%E7%AE%A1%E7%90%86%EF%BC%8C%E6%8F%92%E4%BB%B6%E5%A4%87%E6%B3%A8%EF%BC%8C%E5%BB%B6%E8%BF%9F%E5%90%AF%E5%8A%A8/&quot;&gt;Obsidian插件测评-BetterPluginsManager-插件分组、标签管理，插件备注，延迟启动&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-03-08&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/Obsidian%E5%AE%9E%E7%8E%B0%E5%A4%8D%E5%88%B6%E6%97%B6%E8%87%AA%E5%8A%A8%E4%B8%8A%E4%BC%A0%E5%9B%BE%E7%89%87%E5%88%B0%E5%9B%BE%E5%BA%8A/&quot;&gt;Obsidian实现复制时自动上传图片到图床&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-03-08&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/Anyblock%E6%8F%92%E4%BB%B6%E5%85%A5%E9%97%A8/&quot;&gt;Anyblock插件入门&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-03-08&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://blog.qudange.top/Obsidian/Obcsapi-%E8%B5%8B%E4%BA%88Obsidian%E5%9C%A8%E7%BA%BFapi%E8%83%BD%E5%8A%9B-%E6%8B%93%E5%AE%BDOB%E7%9A%84%E8%83%BD%E5%8A%9B%E8%BE%B9%E7%95%8C/&quot;&gt;Obcsapi-赋予Obsidian在线api能力-拓宽OB的能力边界&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;2025-03-08&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;h1 id=&quot;本网站的实现方式&quot; tabindex=&quot;-1&quot;&gt;本网站的实现方式&lt;/h1&gt;
-&lt;p&gt;这是一个使用 obsidian-digital-garden 实现的博客，我很推荐这个插件，如果你对这种实现方式感兴趣的话，可以查看这个链接&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://dg-docs.ole.dev/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;数字花园 - 免费发布黑曜石笔记 --- Digital Garden - Publish Obsidian Notes For Free&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/" />
-        </entry>
-        <entry>
-            <title>
-                迈向爱折腾的geek的第一步——学会提问、学会查资料
-                
-            </title>
-            <updated>2025-10-03T17:33:00.000Z</updated>
-            <id>https://blog.qudange.top/迈向爱折腾的geek的第一步——学会提问、学会查资料/</id>
-            <content type="html">
-                &lt;h1 id=&quot;geek&quot; tabindex=&quot;-1&quot;&gt;迈向爱折腾的 geek 的第一步：学会提问、学会查资料&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/microblog/"/>
+  </entry><entry>
+    <title>迈向爱折腾的geek的第一步——学会提问、学会查资料</title>
+    <updated>2025-10-03T17:33:00.000Z</updated>
+    <id>https://blog.qudange.top/迈向爱折腾的geek的第一步——学会提问、学会查资料/</id>
+    <content type="html">&lt;h1 id=&quot;geek&quot; tabindex=&quot;-1&quot;&gt;迈向爱折腾的 geek 的第一步：学会提问、学会查资料&lt;/h1&gt;
 &lt;h2 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h2&gt;
 &lt;p&gt;软路由、NAS、虚拟机、群晖、qnap、unraid、PVE、esxi、proxmox、truenas、OMV、PT、刷流、保种、docker、k8s、podman、chatgpt、LLM、self-hosted、自托管、vps、typora、obsidian、思源笔记、memos、joplin、logseq、notion、heptabase、tasker、macrodroid、快捷指令、shotcuts、少数派、v2ex、穿越机、fpv、树莓派、autohotkey、Manim、github……&lt;/p&gt;
 &lt;p&gt;这些词语有没有你熟悉的？有没有你正在关注或者学习的？如果你是一个爱折腾计算机相关的东西的人，早晚会和这些东西打交道。但是想要入门这些圈子，有门槛。这门槛说低不低，说高不高，如果你是一个爱思考、爱学习的人，相信你一定可以在这些事物中找到属于自己的乐趣。当然，如果你不具备上述特质，但是有一颗谦虚的心，也是完全 ok 的。&lt;/p&gt;
@@ -296,19 +103,13 @@
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/迈向爱折腾的geek的第一步——学会提问、学会查资料/" />
-        </entry>
-        <entry>
-            <title>
-                黑群晖意外移除SSD读写缓存后开机，导致raid1存储空间损毁的挽救记录
-                
-            </title>
-            <updated>2026-01-17T05:44:40Z</updated>
-            <id>https://blog.qudange.top/save-my-synology/</id>
-            <content type="html">
-                &lt;h1 id=&quot;参考文章&quot; tabindex=&quot;-1&quot;&gt;参考文章&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/迈向爱折腾的geek的第一步——学会提问、学会查资料/"/>
+  </entry><entry>
+    <title>黑群晖意外移除SSD读写缓存后开机，导致raid1存储空间损毁的挽救记录</title>
+    <updated>2026-12-23T12:44:33Z</updated>
+    <id>https://blog.qudange.top/save-my-synology/</id>
+    <content type="html">&lt;h1 id=&quot;参考文章&quot; tabindex=&quot;-1&quot;&gt;参考文章&lt;/h1&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&quot;https://kb.synology.cn/zh-cn/DSM/tutorial/How_can_I_recover_data_from_my_DiskStation_using_a_PC&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;当 Synology NAS 出现故障时，如何使用计算机恢复数据？ - Synology 知识中心&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://roov.org/2017/11/btrfs-repair/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;群晖存储空间损毁 Btrfs 数据恢复教程 | reizhi (roov.org)&lt;/a&gt;&lt;/li&gt;
@@ -348,19 +149,13 @@
 &lt;li&gt;把数据拷回去&lt;/li&gt;
 &lt;li&gt;把新的16T清空后做为pt专用盘&lt;/li&gt;
 &lt;/ol&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/save-my-synology/" />
-        </entry>
-        <entry>
-            <title>
-                用n8n实现反思翻译
-                
-            </title>
-            <updated>2025-10-05T19:21:00.000Z</updated>
-            <id>https://blog.qudange.top/自托管折腾/用n8n实现反思翻译/</id>
-            <content type="html">
-                &lt;p&gt;用 defy 搭建三步翻译老是报错，想自托管发现 defy 的配置要求很高，于是准备先用之前的 n 8 n 试试。&lt;/p&gt;
+</content>
+    <link href="https://blog.qudange.top/save-my-synology/"/>
+  </entry><entry>
+    <title>用n8n实现反思翻译</title>
+    <updated>2025-10-05T19:21:00.000Z</updated>
+    <id>https://blog.qudange.top/自托管折腾/用n8n实现反思翻译/</id>
+    <content type="html">&lt;p&gt;用 defy 搭建三步翻译老是报错，想自托管发现 defy 的配置要求很高，于是准备先用之前的 n 8 n 试试。&lt;/p&gt;
 &lt;p&gt;更新 n 8 n：1.0.4 更新到 1.44.1&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/%E8%87%AA%E6%89%98%E7%AE%A1%E6%8A%98%E8%85%BE/assets/img-20250208161618623.png&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;采用这样的结构时，会报错 &lt;code&gt;Expected to find the prompt in an input field called &#39;chatInput&#39; (this is what the chat trigger node outputs). To use something else, change the &#39;Prompt&#39; parameter&lt;/code&gt;&lt;/p&gt;
@@ -466,35 +261,23 @@ Edit: I actually think this is why I lose interest in this game so quickly. In t
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/%E8%87%AA%E6%89%98%E7%AE%A1%E6%8A%98%E8%85%BE/assets/img-20250208161620022.png&quot; alt=&quot;assets/img-20250208161620022.png&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/%E8%87%AA%E6%89%98%E7%AE%A1%E6%8A%98%E8%85%BE/assets/img-20250208161620426.png&quot; alt=&quot;assets/img-20250208161620426.png&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/%E8%87%AA%E6%89%98%E7%AE%A1%E6%8A%98%E8%85%BE/assets/img-20250208161620658.png&quot; alt=&quot;assets/img-20250208161620658.png&quot; /&gt;&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/自托管折腾/用n8n实现反思翻译/" />
-        </entry>
-        <entry>
-            <title>
-                follow认证文件
-                
-            </title>
-            <updated>2025-04-15T22:25:00.000Z</updated>
-            <id>https://blog.qudange.top/自托管折腾/follow认证文件/</id>
-            <content type="html">
-                &lt;p&gt;This message is used to verify that this feed (feedId:105271225522095104) belongs to me (userId:72208719763571712). Join me in enjoying the next generation information browser &lt;a href=&quot;https://follow.is/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://follow.is&lt;/a&gt;.&lt;/p&gt;
+</content>
+    <link href="https://blog.qudange.top/自托管折腾/用n8n实现反思翻译/"/>
+  </entry><entry>
+    <title>follow认证文件</title>
+    <updated>2025-04-15T22:25:00.000Z</updated>
+    <id>https://blog.qudange.top/自托管折腾/follow认证文件/</id>
+    <content type="html">&lt;p&gt;This message is used to verify that this feed (feedId:105271225522095104) belongs to me (userId:72208719763571712). Join me in enjoying the next generation information browser &lt;a href=&quot;https://follow.is/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://follow.is&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;![[assets/obsidian-icon-ico.ico]]&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/%E8%87%AA%E6%89%98%E7%AE%A1%E6%8A%98%E8%85%BE/assets/obsidian-icon-png.png&quot; alt=&quot;assets/obsidian-icon-png.png&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;svg id=&quot;custom-logo&quot; width=&quot;512&quot; height=&quot;512&quot; viewBox=&quot;0 0 512 512&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; style=&quot;height:100%;width:100%;&quot;&gt;  &lt;defs&gt;    &lt;radialGradient id=&quot;b&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(-48 -185 123 -32 179 429.7)&quot;&gt;      &lt;stop stop-color=&quot;#fff&quot; stop-opacity=&quot;.4&quot;&gt;&lt;/stop&gt;      &lt;stop offset=&quot;1&quot; stop-opacity=&quot;.1&quot;&gt;&lt;/stop&gt;    &lt;/radialGradient&gt;    &lt;radialGradient id=&quot;c&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(41 -310 229 30 341.6 351.3)&quot;&gt;      &lt;stop stop-color=&quot;#fff&quot; stop-opacity=&quot;.6&quot;&gt;&lt;/stop&gt;      &lt;stop offset=&quot;1&quot; stop-color=&quot;#fff&quot; stop-opacity=&quot;.1&quot;&gt;&lt;/stop&gt;    &lt;/radialGradient&gt;    &lt;radialGradient id=&quot;d&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(57 -261 178 39 190.5 296.3)&quot;&gt;      &lt;stop stop-color=&quot;#fff&quot; stop-opacity=&quot;.8&quot;&gt;&lt;/stop&gt;      &lt;stop offset=&quot;1&quot; stop-color=&quot;#fff&quot; stop-opacity=&quot;.4&quot;&gt;&lt;/stop&gt;    &lt;/radialGradient&gt;    &lt;radialGradient id=&quot;e&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(-79 -133 153 -90 321.4 464.2)&quot;&gt;      &lt;stop stop-color=&quot;#fff&quot; stop-opacity=&quot;.3&quot;&gt;&lt;/stop&gt;      &lt;stop offset=&quot;1&quot; stop-opacity=&quot;.3&quot;&gt;&lt;/stop&gt;    &lt;/radialGradient&gt;    &lt;radialGradient id=&quot;f&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(-29 136 -92 -20 300.7 149.9)&quot;&gt;      &lt;stop stop-color=&quot;#fff&quot; stop-opacity=&quot;0&quot;&gt;&lt;/stop&gt;      &lt;stop offset=&quot;1&quot; stop-color=&quot;#fff&quot; stop-opacity=&quot;.2&quot;&gt;&lt;/stop&gt;    &lt;/radialGradient&gt;    &lt;radialGradient id=&quot;g&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(72 73 -155 153 137.8 225.2)&quot;&gt;      &lt;stop stop-color=&quot;#fff&quot; stop-opacity=&quot;.2&quot;&gt;&lt;/stop&gt;      &lt;stop offset=&quot;1&quot; stop-color=&quot;#fff&quot; stop-opacity=&quot;.4&quot;&gt;&lt;/stop&gt;    &lt;/radialGradient&gt;    &lt;radialGradient id=&quot;h&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(20 118 -251 43 215.1 273.7)&quot;&gt;      &lt;stop stop-color=&quot;#fff&quot; stop-opacity=&quot;.1&quot;&gt;&lt;/stop&gt;      &lt;stop offset=&quot;1&quot; stop-color=&quot;#fff&quot; stop-opacity=&quot;.3&quot;&gt;&lt;/stop&gt;    &lt;/radialGradient&gt;    &lt;radialGradient id=&quot;i&quot; cx=&quot;0&quot; cy=&quot;0&quot; r=&quot;1&quot; gradientUnits=&quot;userSpaceOnUse&quot; gradientTransform=&quot;matrix(-162 -85 268 -510 374.4 371.7)&quot;&gt;      &lt;stop stop-color=&quot;#fff&quot; stop-opacity=&quot;.2&quot;&gt;&lt;/stop&gt;      &lt;stop offset=&quot;.5&quot; stop-color=&quot;#fff&quot; stop-opacity=&quot;.2&quot;&gt;&lt;/stop&gt;      &lt;stop offset=&quot;1&quot; stop-color=&quot;#fff&quot; stop-opacity=&quot;.3&quot;&gt;&lt;/stop&gt;    &lt;/radialGradient&gt;    &lt;filter id=&quot;a&quot; x=&quot;80.1&quot; y=&quot;37&quot; width=&quot;351.1&quot; height=&quot;443.2&quot; filterUnits=&quot;userSpaceOnUse&quot; color-interpolation-filters=&quot;sRGB&quot;&gt;      &lt;feFlood flood-opacity=&quot;0&quot; result=&quot;BackgroundImageFix&quot;&gt;&lt;/feFlood&gt;      &lt;feBlend in=&quot;SourceGraphic&quot; in2=&quot;BackgroundImageFix&quot; result=&quot;shape&quot;&gt;&lt;/feBlend&gt;      &lt;feGaussianBlur stdDeviation=&quot;6.5&quot; result=&quot;effect1_foregroundBlur_744_9191&quot;&gt;&lt;/feGaussianBlur&gt;    &lt;/filter&gt;  &lt;/defs&gt;  &lt;rect id=&quot;logo-bg&quot; fill=&quot;#262626&quot; width=&quot;512&quot; height=&quot;512&quot; rx=&quot;100&quot;&gt;&lt;/rect&gt;  &lt;g filter=&quot;url(#a)&quot;&gt;    &lt;path d=&quot;M359.2 437.5c-2.6 19-21.3 33.9-40 28.7-26.5-7.2-57.2-18.6-84.8-20.7l-42.4-3.2a28 28 0 0 1-18-8.3l-73-74.8a27.7 27.7 0 0 1-5.4-30.7s45-98.6 46.8-103.7c1.6-5.1 7.8-49.9 11.4-73.9a28 28 0 0 1 9-16.5L249 57.2a28 28 0 0 1 40.6 3.4l72.6 91.6a29.5 29.5 0 0 1 6.2 18.3c0 17.3 1.5 53 11.2 76a301.3 301.3 0 0 0 35.6 58.2 14 14 0 0 1 1 15.6c-6.3 10.7-18.9 31.3-36.6 57.6a142.2 142.2 0 0 0-20.5 59.6Z&quot; fill=&quot;#000&quot; fill-opacity=&quot;.3&quot;&gt;&lt;/path&gt;  &lt;/g&gt;  &lt;path id=&quot;arrow&quot; d=&quot;M359.9 434.3c-2.6 19.1-21.3 34-40 28.9-26.4-7.3-57-18.7-84.7-20.8l-42.3-3.2a27.9 27.9 0 0 1-18-8.4l-73-75a27.9 27.9 0 0 1-5.4-31s45.1-99 46.8-104.2c1.7-5.1 7.8-50 11.4-74.2a28 28 0 0 1 9-16.6l86.2-77.5a28 28 0 0 1 40.6 3.5l72.5 92a29.7 29.7 0 0 1 6.2 18.3c0 17.4 1.5 53.2 11.1 76.3a303 303 0 0 0 35.6 58.5 14 14 0 0 1 1.1 15.7c-6.4 10.8-18.9 31.4-36.7 57.9a143.3 143.3 0 0 0-20.4 59.8Z&quot; fill=&quot;#6C31E3&quot;&gt;&lt;/path&gt;  &lt;path d=&quot;M182.7 436.4c33.9-68.7 33-118 18.5-153-13.2-32.4-37.9-52.8-57.3-65.5-.4 1.9-1 3.7-1.8 5.4L96.5 324.8a27.9 27.9 0 0 0 5.5 31l72.9 75c2.3 2.3 5 4.2 7.8 5.6Z&quot; fill=&quot;url(#b)&quot;&gt;&lt;/path&gt;  &lt;path d=&quot;M274.9 297c9.1.9 18 2.9 26.8 6.1 27.8 10.4 53.1 33.8 74 78.9 1.5-2.6 3-5.1 4.6-7.5a1222 1222 0 0 0 36.7-57.9 14 14 0 0 0-1-15.7 303 303 0 0 1-35.7-58.5c-9.6-23-11-58.9-11.1-76.3 0-6.6-2.1-13.1-6.2-18.3l-72.5-92-1.2-1.5c5.3 17.5 5 31.5 1.7 44.2-3 11.8-8.6 22.5-14.5 33.8-2 3.8-4 7.7-5.9 11.7a140 140 0 0 0-15.8 58c-1 24.2 3.9 54.5 20 95Z&quot; fill=&quot;url(#c)&quot;&gt;&lt;/path&gt;  &lt;path d=&quot;M274.8 297c-16.1-40.5-21-70.8-20-95 1-24 8-42 15.8-58l6-11.7c5.8-11.3 11.3-22 14.4-33.8a78.5 78.5 0 0 0-1.7-44.2 28 28 0 0 0-39.4-2l-86.2 77.5a28 28 0 0 0-9 16.6L144.2 216c0 .7-.2 1.3-.3 2 19.4 12.6 44 33 57.3 65.3 2.6 6.4 4.8 13.1 6.4 20.4a200 200 0 0 1 67.2-6.8Z&quot; fill=&quot;url(#d)&quot;&gt;&lt;/path&gt;  &lt;path d=&quot;M320 463.2c18.6 5.1 37.3-9.8 39.9-29a153 153 0 0 1 15.9-52.2c-21-45.1-46.3-68.5-74-78.9-29.5-11-61.6-7.3-94.2.6 7.3 33.1 3 76.4-24.8 132.7 3.1 1.6 6.6 2.5 10.1 2.8l43.9 3.3c23.8 1.7 59.3 14 83.2 20.7Z&quot; fill=&quot;url(#e)&quot;&gt;&lt;/path&gt;  &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M255 200.5c-1.1 24 1.9 51.4 18 91.8l-5-.5c-14.5-42.1-17.7-63.7-16.6-88 1-24.3 8.9-43 16.7-59 2-4 6.6-11.5 8.6-15.3 5.8-11.3 9.7-17.2 13-27.5 4.8-14.4 3.8-21.2 3.2-28 3.7 24.5-10.4 45.8-21 67.5a145 145 0 0 0-17 59Z&quot; fill=&quot;url(#f)&quot;&gt;&lt;/path&gt;  &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M206 285.1c2 4.4 3.7 8 4.9 13.5l-4.3 1c-1.7-6.4-3-11-5.5-16.5-14.6-34.3-38-52-57-65 23 12.4 46.7 31.9 61.9 67Z&quot; fill=&quot;url(#g)&quot;&gt;&lt;/path&gt;  &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M211.1 303c8 37.5-1 85.2-27.5 131.6 22.2-46 33-90.1 24-131l3.5-.7Z&quot; fill=&quot;url(#h)&quot;&gt;&lt;/path&gt;  &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M302.7 299.5c43.5 16.3 60.3 52 72.8 81.9-15.5-31.2-37-65.7-74.4-78.5-28.4-9.8-52.4-8.6-93.5.7l-.9-4c43.6-10 66.4-11.2 96 0Z&quot; fill=&quot;url(#i)&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/自托管折腾/follow认证文件/" />
-        </entry>
-        <entry>
-            <title>
-                解决vivaldi浏览器Crtl+E无法在Discord中唤出面板的问题
-                
-            </title>
-            <updated>2025-12-31T11:30:00.000Z</updated>
-            <id>https://blog.qudange.top/vivaldi-discord-hotkey-issue/</id>
-            <content type="html">
-                &lt;p&gt;我个人比较喜欢用的 chrome 系浏览器就是 &lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;Vivaldi&lt;/a&gt;，它有一个很好用的全局命令面板，默认使用 &lt;code&gt;Ctrl+E&lt;/code&gt; 唤出，但是 &lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;Discord&lt;/a&gt; 会劫持这个快捷键，并且设置中无法关闭。&lt;/p&gt;
+</content>
+    <link href="https://blog.qudange.top/自托管折腾/follow认证文件/"/>
+  </entry><entry>
+    <title>解决vivaldi浏览器Crtl+E无法在Discord中唤出面板的问题</title>
+    <updated>2025-12-31T11:30:00.000Z</updated>
+    <id>https://blog.qudange.top/vivaldi-discord-hotkey-issue/</id>
+    <content type="html">&lt;p&gt;我个人比较喜欢用的 chrome 系浏览器就是 &lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;Vivaldi&lt;/a&gt;，它有一个很好用的全局命令面板，默认使用 &lt;code&gt;Ctrl+E&lt;/code&gt; 唤出，但是 &lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;Discord&lt;/a&gt; 会劫持这个快捷键，并且设置中无法关闭。&lt;/p&gt;
 &lt;p&gt;这个时候我们可以使用 &lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;TamperMonkey&lt;/a&gt; 脚本来实现禁用网页快捷键，以下脚本使用 ChatGPT 编写&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;// ==UserScript==
 // @name         Let browser Ctrl+E work on Discord
@@ -516,38 +299,26 @@ window.addEventListener(
 
 
 &lt;/code&gt;&lt;/pre&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/vivaldi-discord-hotkey-issue/" />
-        </entry>
-        <entry>
-            <title>
-                边看视频边做Obsidian笔记，试试HoverNotes
-                
-            </title>
-            <updated>2025-10-03T17:13:00.000Z</updated>
-            <id>https://blog.qudange.top/效率工具/边看视频边做Obsidian笔记，试试HoverNotes/</id>
-            <content type="html">
-                &lt;p&gt;分享一个我最近在用的视频笔记工具 Chrome拓展【HoverNotes】&lt;/p&gt;
+</content>
+    <link href="https://blog.qudange.top/vivaldi-discord-hotkey-issue/"/>
+  </entry><entry>
+    <title>边看视频边做Obsidian笔记，试试HoverNotes</title>
+    <updated>2025-10-03T17:13:00.000Z</updated>
+    <id>https://blog.qudange.top/效率工具/边看视频边做Obsidian笔记，试试HoverNotes/</id>
+    <content type="html">&lt;p&gt;分享一个我最近在用的视频笔记工具 Chrome拓展【HoverNotes】&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/assets/75706_1.png&quot; alt=&quot;assets/75706_1.png&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;先说缺点是需要登录，但免费账号可以免费在YouTube与哔哩哔哩上使用除了ai以外的功能，够用了，支持大部分视频平台，也支持本地视频。&lt;/p&gt;
 &lt;p&gt;使用方法很简单，第一次使用配置笔记保存的位置，后续笔记就会以md格式保存到本地，实现与obsidian的无缝联动。&lt;/p&gt;
 &lt;p&gt;插件识别到网页中在浏览视频时，视频左上角会一个悬浮按钮，点击之后就能打开一个嵌入视频的编辑器，可以一边播放一边写笔记，有快速插入当前画面与时间点的按钮，还能自动生成笔记的属性（标题、简介、作者、来源、创建时间）&lt;/p&gt;
 &lt;p&gt;另外还可以切换成悬浮窗模式，这样就可以查看评论区或者使用原网页的功能&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/assets/74552_1.png&quot; alt=&quot;assets/74552_1.png&quot; /&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/assets/86970_1.png&quot; alt=&quot;assets/86970_1.png&quot; /&gt;&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/效率工具/边看视频边做Obsidian笔记，试试HoverNotes/" />
-        </entry>
-        <entry>
-            <title>
-                用反思翻译法提升大语言模型翻译的质量
-                
-            </title>
-            <updated>2025-04-18T02:00:00.000Z</updated>
-            <id>https://blog.qudange.top/效率工具/用反思翻译法提升大语言模型翻译的质量/</id>
-            <content type="html">
-                &lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/效率工具/边看视频边做Obsidian笔记，试试HoverNotes/"/>
+  </entry><entry>
+    <title>用反思翻译法提升大语言模型翻译的质量</title>
+    <updated>2025-04-18T02:00:00.000Z</updated>
+    <id>https://blog.qudange.top/效率工具/用反思翻译法提升大语言模型翻译的质量/</id>
+    <content type="html">&lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
 &lt;p&gt;反思翻译法，又称三步翻译法、多轮翻译法；具体实现方法就是让大语言模型（LLM）按照如下步骤进行翻译：&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;初步翻译：让 AI 进行初步翻译&lt;/li&gt;
@@ -733,19 +504,13 @@ window.addEventListener(
 &lt;/blockquote&gt;
 &lt;h1 id=&quot;总结&quot; tabindex=&quot;-1&quot;&gt;总结&lt;/h1&gt;
 &lt;p&gt;LLM 在文字领域是一块巨大的璞玉，而反思翻译法则起到雕琢的作用，我相信在不久的将来，不同语言之间的隔阂会越来越小，阅读外语不再令人望而生畏。&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/效率工具/用反思翻译法提升大语言模型翻译的质量/" />
-        </entry>
-        <entry>
-            <title>
-                安卓党狂喜！开源语音输入法「言犀键盘」：Rime 用户终于不用来回切输入法了
-                
-            </title>
-            <updated>2025-10-25T10:07:00.000Z</updated>
-            <id>https://blog.qudange.top/效率工具/安卓党狂喜！开源语音输入法「言犀键盘」：Rime 用户终于不用来回切输入法了/</id>
-            <content type="html">
-                &lt;p&gt;作为安卓 + Rime 输入法深度用户，我之前一直被语音输入搞得很崩溃 —— 想用语音就得切到讯飞，输完再切回 Rime，来回切换又麻烦又打断思路。直到发现 Linux Do 论坛用户开发的「言犀键盘」，不仅解决了我的痛点，体验甚至追上了 iOS 上的标杆软件，今天必须认真安利给大家！&lt;/p&gt;
+</content>
+    <link href="https://blog.qudange.top/效率工具/用反思翻译法提升大语言模型翻译的质量/"/>
+  </entry><entry>
+    <title>安卓党狂喜！开源语音输入法「言犀键盘」：Rime 用户终于不用来回切输入法了</title>
+    <updated>2025-10-25T10:07:00.000Z</updated>
+    <id>https://blog.qudange.top/效率工具/安卓党狂喜！开源语音输入法「言犀键盘」：Rime 用户终于不用来回切输入法了/</id>
+    <content type="html">&lt;p&gt;作为安卓 + Rime 输入法深度用户，我之前一直被语音输入搞得很崩溃 —— 想用语音就得切到讯飞，输完再切回 Rime，来回切换又麻烦又打断思路。直到发现 Linux Do 论坛用户开发的「言犀键盘」，不仅解决了我的痛点，体验甚至追上了 iOS 上的标杆软件，今天必须认真安利给大家！&lt;/p&gt;
 &lt;p&gt;先跟用过 iOS 的朋友提一嘴，好的语音输入工具该有的样子，比如 Spokenly 那种：能选本地 / 在线模型、支持 LLM 后处理文本（去语气词、口语转书面）。但 iOS 第三方键盘权限太死，用的时候得跳应用、还会占语音通道，听音乐时语音输入甚至会降音质，而且永远没法和自己常用的键盘共存。&lt;/p&gt;
 &lt;p&gt;而安卓的「言犀键盘」，直接把这些问题全解决了，还加了不少惊喜功能：&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/%E6%95%88%E7%8E%87%E5%B7%A5%E5%85%B7/assets/7ac7117e7bc312ca7762cd8344531bdef02bd790.png&quot; alt=&quot;assets/7ac7117e7bc312ca7762cd8344531bdef02bd790.png&quot; /&gt;&lt;/p&gt;
@@ -772,19 +537,13 @@ window.addEventListener(
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;最后再总结下，如果你是安卓用户，尤其是习惯用 Rime 等小众键盘、需要高频语音输入的人，「言犀键盘」绝对值得试！直接去 GitHub（&lt;a href=&quot;https://github.com/BryceWG/LexiSharp-Keyboard&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;BryceWG/LexiSharp-Keyboard&lt;/a&gt;）就能下载，亲测用下来，比我之前试过的所有安卓语音输入法都顺手～&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/效率工具/安卓党狂喜！开源语音输入法「言犀键盘」：Rime 用户终于不用来回切输入法了/" />
-        </entry>
-        <entry>
-            <title>
-                ollama离线运行AI模型-反思翻译法-沉浸式翻译-免费又好用的翻译
-                
-            </title>
-            <updated>2025-04-18T02:00:00.000Z</updated>
-            <id>https://blog.qudange.top/效率工具/ollama离线运行AI模型-反思翻译法-沉浸式翻译-免费又好用的翻译/</id>
-            <content type="html">
-                &lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/效率工具/安卓党狂喜！开源语音输入法「言犀键盘」：Rime 用户终于不用来回切输入法了/"/>
+  </entry><entry>
+    <title>ollama离线运行AI模型-反思翻译法-沉浸式翻译-免费又好用的翻译</title>
+    <updated>2025-04-18T02:00:00.000Z</updated>
+    <id>https://blog.qudange.top/效率工具/ollama离线运行AI模型-反思翻译法-沉浸式翻译-免费又好用的翻译/</id>
+    <content type="html">&lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
 &lt;h2 id=&quot;设备需求与劝退&quot; tabindex=&quot;-1&quot;&gt;设备需求与劝退&lt;/h2&gt;
 &lt;p&gt;本文中我使用的设备是 &lt;code&gt;2020 M1 macbook pro 16g&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;如果你想学习本文的操作，建议先检查自己的设备是否满足以下任一要求：&lt;/p&gt;
@@ -846,19 +605,13 @@ It seems to me that any uncensored LLM run locally can be used to generate illeg
 &lt;p&gt;在我看来，任何本地运行的未经审查的大型语言模型（LLM）都可能被用来生成非法内容，无论用户是否有意，因此可能会根据这项法律被起诉。或者我理解错了？&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;可以看到传统机器翻译的天花板 DeepL 的翻译结果也不尽人意，LLM 具备的上下文感知功能在翻译领域真的太强了。另外同样使用 deepseek-v3 ，不同的 prompt 也会产生不同的效果，因此 prompt 工程也很重要。&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/效率工具/ollama离线运行AI模型-反思翻译法-沉浸式翻译-免费又好用的翻译/" />
-        </entry>
-        <entry>
-            <title>
-                让Obsidian的光标丝滑移动
-                
-            </title>
-            <updated>2025-04-18T02:00:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/让Obsidian的光标丝滑移动/</id>
-            <content type="html">
-                &lt;h1 id=&quot;更新版本&quot; tabindex=&quot;-1&quot;&gt;更新版本&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/效率工具/ollama离线运行AI模型-反思翻译法-沉浸式翻译-免费又好用的翻译/"/>
+  </entry><entry>
+    <title>让Obsidian的光标丝滑移动</title>
+    <updated>2025-04-18T02:00:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/让Obsidian的光标丝滑移动/</id>
+    <content type="html">&lt;h1 id=&quot;更新版本&quot; tabindex=&quot;-1&quot;&gt;更新版本&lt;/h1&gt;
 &lt;p&gt;下面提到的 &lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;Ninja Cursor&lt;/a&gt; 配合CSS会在一些情况下出现bug，现在我更推荐使用 &lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;Animated Cursor&lt;/a&gt; 插件，安装这个插件无须配合CSS。&lt;/p&gt;
 &lt;p&gt;** ↓↓下文已过时！↓↓**&lt;/p&gt;
 &lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
@@ -930,19 +683,13 @@ body:has(.x-cursor) * {
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;/section&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/让Obsidian的光标丝滑移动/" />
-        </entry>
-        <entry>
-            <title>
-                解决“Obsidian wiki链接采用相对路径模式时会显示冗长的相对路径”的问题
-                
-            </title>
-            <updated>2025-12-18T11:51:00.000Z</updated>
-            <id>https://blog.qudange.top/I-modded-Anchor-Link-Display-Text/</id>
-            <content type="html">
-                &lt;h1 id=&quot;正文&quot; tabindex=&quot;-1&quot;&gt;正文&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/让Obsidian的光标丝滑移动/"/>
+  </entry><entry>
+    <title>解决“Obsidian wiki链接采用相对路径模式时会显示冗长的相对路径”的问题</title>
+    <updated>2025-12-18T11:51:00.000Z</updated>
+    <id>https://blog.qudange.top/I-modded-Anchor-Link-Display-Text/</id>
+    <content type="html">&lt;h1 id=&quot;正文&quot; tabindex=&quot;-1&quot;&gt;正文&lt;/h1&gt;
 &lt;p&gt;我修改了 &lt;a class=&quot;internal-link is-unresolved&quot; href=&quot;https://blog.qudange.top/404&quot; target=&quot;&quot;&gt;Anchor Link Display Text&lt;/a&gt; 来解决这个问题。已经给原作者提 PR 了，在他合并我的 PR 之前，可以去我 fork 的仓库下载：&lt;a href=&quot;https://github.com/dangehub/anchor-link-display-text/releases/tag/1.3.1&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;Release 1.3.1 · dangehub/anchor-link-display-text&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;需要在插件设置中打开 &lt;code&gt;Auto alias note links&lt;/code&gt; 选项。&lt;/p&gt;
 &lt;p&gt;效果展示：&lt;/p&gt;
@@ -953,19 +700,13 @@ body:has(.x-cursor) * {
 &lt;p&gt;在搜索“相对链接太长”这个话题时，发现 2020 年就有人反馈过这个问题，而官方在 2023 年给出的答复是“会在 1.2”版本中解决这个问题，而快三年过去了，Obsidian 都更新到 1.11 了，这个问题依然存在。&lt;/p&gt;
 &lt;p&gt;而我现在的实现方式也是不够完美的，如果链接的对象被修改了，Obsidian 会自动更新链接，但是 &lt;code&gt;display text&lt;/code&gt; 不会被自动更新。&lt;/p&gt;
 &lt;p&gt;所以可能目前最好的方式还是使用 &lt;code&gt;尽可能简短的形式&lt;/code&gt;，并且在未来有需求的时候，使用脚本/插件转换之。&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/I-modded-Anchor-Link-Display-Text/" />
-        </entry>
-        <entry>
-            <title>
-                在移动端设备上管理Obsidian待办和备忘的方法探讨
-                
-            </title>
-            <updated>2025-10-07T18:04:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/在移动端设备上管理Obsidian待办和备忘的方法探讨/</id>
-            <content type="html">
-                &lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/I-modded-Anchor-Link-Display-Text/"/>
+  </entry><entry>
+    <title>在移动端设备上管理Obsidian待办和备忘的方法探讨</title>
+    <updated>2025-10-07T18:04:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/在移动端设备上管理Obsidian待办和备忘的方法探讨/</id>
+    <content type="html">&lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
 &lt;p&gt;虽然我不提倡 all in one，但是我一直希望能使用 Obsidian 管理我的待办。虽然可以用 tasks、reminder 之类的插件来实现 Obsidian 内部的待办管理，但是对于普通人来说，手机才是真正有提醒功能的终端，而移动端 Obsidian 不能调用系统级的通知，即便它能，也会受到启动缓慢且无法常驻后台的短板的制约，因此我们需要更轻量而稳定的实现方法。&lt;/p&gt;
 &lt;p&gt;好在 Obsidian 是基于 md 开放格式的软件，我们完全可以用其他软件来读取笔记，然后按照对应规则来解析笔记的待办。除了自行实现外，我也发现了一些应用在努力完成这样的目标。后文会介绍现有的第三方应用与自行实现的方法，宥于个人能力与精力的有限，难以做到全面准确，如有错漏，欢迎批评指正。&lt;/p&gt;
 &lt;h1 id=&quot;省流&quot; tabindex=&quot;-1&quot;&gt;省流&lt;/h1&gt;
@@ -1102,19 +843,13 @@ body:has(.x-cursor) * {
 &lt;p&gt;&lt;a href=&quot;https://www.reddit.com/r/ObsidianMD/comments/1i4zpom/ios_shortcut/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;iOS 快捷方式 ： r/ObsidianMD --- iOS Shortcut : r/ObsidianMD&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id=&quot;fv&quot; tabindex=&quot;-1&quot;&gt;fv 悬浮球记笔记（偏题）&lt;/h2&gt;
 &lt;p&gt;&lt;a href=&quot;https://forum-zh.obsidian.md/t/topic/5687/2&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;安卓利用FV悬浮球实现不打开ob进行文本快捷输入（包括图片自动上传图床后的外链） - 经验分享 - Obsidian 中文论坛&lt;/a&gt;&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/在移动端设备上管理Obsidian待办和备忘的方法探讨/" />
-        </entry>
-        <entry>
-            <title>
-                一键把excalidraw的头脑风暴输出为线性文章
-                
-            </title>
-            <updated>2026-01-17T05:44:40Z</updated>
-            <id>https://blog.qudange.top/nonlinear-output/</id>
-            <content type="html">
-                &lt;h1 id=&quot;非线性思考与线性输出&quot; tabindex=&quot;-1&quot;&gt;非线性思考与线性输出&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/在移动端设备上管理Obsidian待办和备忘的方法探讨/"/>
+  </entry><entry>
+    <title>一键把excalidraw的头脑风暴输出为线性文章</title>
+    <updated>2026-12-23T12:44:33Z</updated>
+    <id>https://blog.qudange.top/nonlinear-output/</id>
+    <content type="html">&lt;h1 id=&quot;非线性思考与线性输出&quot; tabindex=&quot;-1&quot;&gt;非线性思考与线性输出&lt;/h1&gt;
 &lt;p&gt;我以前一直都是采用传统的笔记方法，从上往下写。&lt;/p&gt;
 &lt;p&gt;这种线性似乎是理所应当、浑然天成的，但是人在想问题的时候又喜欢在草稿上写写画画，这个时候思维的组织方式却是非线性的。&lt;/p&gt;
 &lt;p&gt;接近的概念就是头脑风暴之类的思考组织方式，无意掉书袋，因此本文不再就此概念做过多讨论，我们姑且定义两种方式，不再深究其描述是否准确：&lt;/p&gt;
@@ -1148,12 +883,12 @@ body:has(.x-cursor) * {
 &lt;p&gt;本脚本的全名应该叫 &lt;code&gt;excalidraw线性输出到同名笔记&lt;/code&gt;，它的功能也很简单，一言以蔽之：通过识别规定格式的文本，把与文本组合的内容以 excalidraw 的嵌入链接形式输出到对应笔记的指定标题下。&lt;/p&gt;
 &lt;p&gt;如下图所示：&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/105-%E6%9E%81%E5%AE%A2/%E5%86%99%E4%BD%9C%E5%B7%A5%E5%85%B7/assets/Pasted%20image%2020240910102034.png&quot; alt=&quot;assets/Pasted image 20240910102034.png&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;本脚本通过识别形如 &lt;code&gt;&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#1&quot;&gt;#1&lt;/a&gt; 标题&lt;/code&gt; 的文本，解析为 &lt;code&gt;标题&lt;/code&gt;，并将该文本所属的组合（优先级分别为：Frame&amp;gt;Group&amp;gt;Element）引用链接插入到标题之后。&lt;/p&gt;
+&lt;p&gt;本脚本通过识别形如 &lt;code&gt;&lt;a class=&quot;tag&quot; data-content=&quot;#1&quot;&gt;#1&lt;/a&gt; 标题&lt;/code&gt; 的文本，解析为 &lt;code&gt;标题&lt;/code&gt;，并将该文本所属的组合（优先级分别为：Frame&amp;gt;Group&amp;gt;Element）引用链接插入到标题之后。&lt;/p&gt;
 &lt;p&gt;脚本的优点：&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;保留了 excalidraw 的图形能力&lt;/li&gt;
 &lt;li&gt;将内容输出到指定文件并生成逐级标题，让思考输出的内容可以与文件本身融合，大纲可识别&lt;/li&gt;
-&lt;li&gt;支持自定义在哪个标题后插入，并且会根据设置标题动态调整生成标题的层级（比如设置在 &lt;code&gt;&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#灵感&quot;&gt;#灵感&lt;/a&gt;&lt;/code&gt; 后插入，则从二级标题开始生成，如果设置为 &lt;code&gt;##灵感&lt;/code&gt;，则会从三级标题开始生成，确保生成内容为子内容）&lt;/li&gt;
+&lt;li&gt;支持自定义在哪个标题后插入，并且会根据设置标题动态调整生成标题的层级（比如设置在 &lt;code&gt;&lt;a class=&quot;tag&quot; data-content=&quot;#灵感&quot;&gt;#灵感&lt;/a&gt;&lt;/code&gt; 后插入，则从二级标题开始生成，如果设置为 &lt;code&gt;##灵感&lt;/code&gt;，则会从三级标题开始生成，确保生成内容为子内容）&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h2 id=&quot;脚本使用说明&quot; tabindex=&quot;-1&quot;&gt;脚本使用说明&lt;/h2&gt;
 &lt;h3 id=&quot;下载&quot; tabindex=&quot;-1&quot;&gt;下载&lt;/h3&gt;
@@ -1261,7 +996,7 @@ const imageWidth = settings[&amp;quot;Image Width&amp;quot;].value;
 
   
 
-// 计算customMiscHeader中的 &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#数量&quot;&gt;#数量&lt;/a&gt;
+// 计算customMiscHeader中的 &lt;a class=&quot;tag&quot; data-content=&quot;#数量&quot;&gt;#数量&lt;/a&gt;
 
   
 
@@ -1909,19 +1644,13 @@ await app.vault.modify(outputFile, outputContent);
 
 new Notice(`✅ Excalidraw 内容已更新到文件：${outputPath}`, 2000);
 &lt;/code&gt;&lt;/pre&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/nonlinear-output/" />
-        </entry>
-        <entry>
-            <title>
-                obsidian技巧之用maoxian插件剪藏网络文章，同时把图片下载到本地
-                
-            </title>
-            <updated>2025-10-05T23:57:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/obsidian技巧之用maoxian插件剪藏网络文章，同时把图片下载到本地/</id>
-            <content type="html">
-                &lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/nonlinear-output/"/>
+  </entry><entry>
+    <title>obsidian技巧之用maoxian插件剪藏网络文章，同时把图片下载到本地</title>
+    <updated>2025-10-05T23:57:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/obsidian技巧之用maoxian插件剪藏网络文章，同时把图片下载到本地/</id>
+    <content type="html">&lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
 &lt;p&gt;今天在学习隐写术的时候看到一篇挺有价值的文章，本来想用 ob 官方的剪藏工具保存下来，但是发现官方工具到现在还不能把网络图片下载下来，这对于剪藏防丢失这个目的来说，这种级别就是不可用的，于是还是换工具了，调研了一下，发现 maoxian 可能是最适合我的。&lt;/p&gt;
 &lt;p&gt;maoxian 的优势：&lt;/p&gt;
 &lt;ul&gt;
@@ -2171,21 +1900,15 @@ new Notice(`✅ Excalidraw 内容已更新到文件：${outputPath}`, 2000);
   &amp;quot;backupAt&amp;quot;: &amp;quot;2024-12-17 16:25:24&amp;quot;
 }
 &lt;/code&gt;&lt;/pre&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/obsidian技巧之用maoxian插件剪藏网络文章，同时把图片下载到本地/" />
-        </entry>
-        <entry>
-            <title>
-                Thino与Mac软件popclip联动-实现系统级全局划词摘录
-                
-            </title>
-            <updated>2025-10-06T18:08:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/Thino与Mac软件popclip联动-实现系统级全局划词摘录/</id>
-            <content type="html">
-                &lt;p&gt;简单介绍一下 popclip：&lt;/p&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/obsidian技巧之用maoxian插件剪藏网络文章，同时把图片下载到本地/"/>
+  </entry><entry>
+    <title>Thino与Mac软件popclip联动-实现系统级全局划词摘录</title>
+    <updated>2025-10-06T18:08:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/Thino与Mac软件popclip联动-实现系统级全局划词摘录/</id>
+    <content type="html">&lt;p&gt;简单介绍一下 popclip：&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;PopClip 是一款 macOS 效率工具，选中文本后弹出快捷工具栏，支持复制、粘贴、搜索等操作，并可通过扩展插件实现翻译、格式化、笔记保存等功能。&lt;/p&gt;
+&lt;p&gt; PopClip 是一款 macOS 效率工具，选中文本后弹出快捷工具栏，支持复制、粘贴、搜索等操作，并可通过扩展插件实现翻译、格式化、笔记保存等功能。&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;popclip 有一个插件可以把选中的文本发送到 Obsidian 中，如果是在浏览器中选中文本，还可以用 md 格式把标题与链接插入到笔记中，很适合摘录。&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/Obsidian/assets/Clipboard-20250207-121434-348.gif&quot; alt=&quot;assets/Clipboard-20250207-121434-348.gif&quot; /&gt;&lt;/p&gt;
@@ -2196,19 +1919,13 @@ new Notice(`✅ Excalidraw 内容已更新到文件：${outputPath}`, 2000);
 &lt;p&gt;3.在 popclip 中设置库名称&lt;/p&gt;
 &lt;p&gt;4.勾选 &lt;code&gt;include timestamp&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/Obsidian/assets/Pasted%20image%2020250207201859.png&quot; alt=&quot;assets/Pasted image 20250207201859.png&quot; /&gt;&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/Thino与Mac软件popclip联动-实现系统级全局划词摘录/" />
-        </entry>
-        <entry>
-            <title>
-                Obsidian轻量级PPT教程
-                
-            </title>
-            <updated>2025-04-18T02:00:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/Obsidian轻量级PPT教程/</id>
-            <content type="html">
-                &lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/Thino与Mac软件popclip联动-实现系统级全局划词摘录/"/>
+  </entry><entry>
+    <title>Obsidian轻量级PPT教程</title>
+    <updated>2025-04-18T02:00:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/Obsidian轻量级PPT教程/</id>
+    <content type="html">&lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
 &lt;p&gt;不论是学习还是工作，我们总有需要展示内容的时候，一般会用幻灯片 &lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;https://blog.qudange.top/#fn1&quot; id=&quot;fnref1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt; 来完成。PPT 相较于传统文稿，可以更直观地将信息传递给观众，通过图文结合的方式展现内容，同时利用动画效果引导视线，减轻演讲者的压力。&lt;/p&gt;
 &lt;p&gt;随着我们在 Obsidian（后文简称 ob）笔记系统中的应用日渐深入，用 ob 制作 PPT 的需求变得自然而然。本文将介绍几种在 ob 中制作 PPT 的常见方式，包括 ob 自带的幻灯片与白板核心插件，以及第三方插件 Slides Extend、Advanced Canvas 和 Excalidraw。&lt;/p&gt;
 &lt;p&gt;当然，Obsidian 在制作 PPT 领域无法与专业软件相提并论，因此建议大家结合自己的实际需求和 Obsidian 的功能限制，选择最适合的方式进行尝试。&lt;/p&gt;
@@ -2320,19 +2037,13 @@ new Notice(`✅ Excalidraw 内容已更新到文件：${outputPath}`, 2000);
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;/section&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/Obsidian轻量级PPT教程/" />
-        </entry>
-        <entry>
-            <title>
-                Obsidian插件测评-i18n-汉化插件、翻译词典编辑器、云端共享词典、内置沉浸式翻译
-                
-            </title>
-            <updated>2025-04-18T02:00:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/Obsidian插件测评/Obsidian插件测评-i18n-汉化插件、翻译词典编辑器、云端共享词典、内置沉浸式翻译/</id>
-            <content type="html">
-                &lt;h1 id=&quot;插件简介&quot; tabindex=&quot;-1&quot;&gt;插件简介&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/Obsidian轻量级PPT教程/"/>
+  </entry><entry>
+    <title>Obsidian插件测评-i18n-汉化插件、翻译词典编辑器、云端共享词典、内置沉浸式翻译</title>
+    <updated>2025-04-18T02:00:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/Obsidian插件测评/Obsidian插件测评-i18n-汉化插件、翻译词典编辑器、云端共享词典、内置沉浸式翻译/</id>
+    <content type="html">&lt;h1 id=&quot;插件简介&quot; tabindex=&quot;-1&quot;&gt;插件简介&lt;/h1&gt;
 &lt;p&gt;i18n 是一款用于翻译 Obsidian 插件的插件，入门用户可以一键下载其他用户分享的成品词典，进阶用户可以使用内置编辑器翻译插件，支持百度翻译与 ChatGPT ，同时也内置了沉浸式翻译用于应急，最后用户可以选择分享自己的词典，插件内置了贡献用户榜单，截止 2025 年 01 月 10 日，已翻译了近 300 款插件。&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/Obsidian/Obsidian%E6%8F%92%E4%BB%B6%E6%B5%8B%E8%AF%84/assets/Pasted%20image%2020250112004224.png&quot; alt=&quot;assets/Pasted image 20250112004224.png&quot; /&gt;&lt;/p&gt;
 &lt;h2 id=&quot;使用示例&quot; tabindex=&quot;-1&quot;&gt;使用示例&lt;/h2&gt;
@@ -2709,27 +2420,21 @@ console.error(&#39;清理过程中出错:&#39;, error);
 &lt;/li&gt;
 &lt;li id=&quot;fn4&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;joethei 负责插件审查和开发生态系统，据我观察，几乎所有插件都由他审核。 &lt;a href=&quot;https://blog.qudange.top/#fnref4&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
-&lt;li id=&quot;fn5&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;如果想查看此事的详细记录，可以查看 &lt;a href=&quot;https://github.com/0011000000110010/obsidian-i18n/discussions/19&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;关于这个插件无法上架的解释以及与官方人员的讨论记录obsidian-i18n · Discussion &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#19&quot;&gt;#19&lt;/a&gt;&lt;/a&gt; &lt;a href=&quot;https://blog.qudange.top/#fnref5&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;li id=&quot;fn5&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;如果想查看此事的详细记录，可以查看 &lt;a href=&quot;https://github.com/0011000000110010/obsidian-i18n/discussions/19&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;关于这个插件无法上架的解释以及与官方人员的讨论记录obsidian-i18n · Discussion &lt;a class=&quot;tag&quot; data-content=&quot;#19&quot;&gt;#19&lt;/a&gt;&lt;/a&gt; &lt;a href=&quot;https://blog.qudange.top/#fnref5&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&quot;fn6&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://forum.obsidian.md/t/allow-users-to-translate-plugins/84437/1&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;允许用户翻译插件 - 功能存档 - Obsidian Forum --- Allow users to translate plugins - Feature archive - Obsidian Forum&lt;/a&gt; &lt;a href=&quot;https://blog.qudange.top/#fnref6&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
-&lt;li id=&quot;fn7&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/0011000000110010/obsidian-i18n/issues/18&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;Remove all translations for obsidian-tasks-plugin - 删除所有 obsidian-tasks-plugin 的翻译文件。 · Issue &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#18&quot;&gt;#18&lt;/a&gt;&lt;/a&gt; &lt;a href=&quot;https://blog.qudange.top/#fnref7&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;li id=&quot;fn7&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/0011000000110010/obsidian-i18n/issues/18&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;Remove all translations for obsidian-tasks-plugin - 删除所有 obsidian-tasks-plugin 的翻译文件。 · Issue &lt;a class=&quot;tag&quot; data-content=&quot;#18&quot;&gt;#18&lt;/a&gt;&lt;/a&gt; &lt;a href=&quot;https://blog.qudange.top/#fnref7&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;/section&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/Obsidian插件测评/Obsidian插件测评-i18n-汉化插件、翻译词典编辑器、云端共享词典、内置沉浸式翻译/" />
-        </entry>
-        <entry>
-            <title>
-                Obsidian插件测评-BetterPluginsManager-插件分组、标签管理，插件备注，延迟启动
-                
-            </title>
-            <updated>2025-04-15T22:24:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/Obsidian插件测评/Obsidian插件测评-BetterPluginsManager-插件分组、标签管理，插件备注，延迟启动/</id>
-            <content type="html">
-                &lt;h1 id=&quot;插件简介&quot; tabindex=&quot;-1&quot;&gt;插件简介&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/Obsidian插件测评/Obsidian插件测评-i18n-汉化插件、翻译词典编辑器、云端共享词典、内置沉浸式翻译/"/>
+  </entry><entry>
+    <title>Obsidian插件测评-BetterPluginsManager-插件分组、标签管理，插件备注，延迟启动</title>
+    <updated>2025-04-15T22:24:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/Obsidian插件测评/Obsidian插件测评-BetterPluginsManager-插件分组、标签管理，插件备注，延迟启动/</id>
+    <content type="html">&lt;h1 id=&quot;插件简介&quot; tabindex=&quot;-1&quot;&gt;插件简介&lt;/h1&gt;
 &lt;p&gt;Better Plugins Manager (BPM)是一款 Obsidian 插件管理工具，功能包括：插件分组、标签管理、备注和延迟启动，提升插件管理效率和用户体验。&lt;/p&gt;
 &lt;h2 id=&quot;使用示例&quot; tabindex=&quot;-1&quot;&gt;使用示例&lt;/h2&gt;
 &lt;h3 id=&quot;and-amp&quot; tabindex=&quot;-1&quot;&gt;插件分组&amp;amp;延迟启动&lt;/h3&gt;
@@ -2777,19 +2482,13 @@ console.error(&#39;清理过程中出错:&#39;, error);
 &lt;h1 id=&quot;闲谈&quot; tabindex=&quot;-1&quot;&gt;闲谈&lt;/h1&gt;
 &lt;p&gt;有一段时间我一直想优化我的Obsidian启动速度，一个常用的方案就是让一部分插件在Obsidian启动后再启动。于是我尝试了很多方案，一开始我使用templater脚本来实现插件延迟启动，但是这种方案依赖于代码，不方便随时修改，然后我使用了 &lt;a href=&quot;https://github.com/Mocca101/obsidian-plugin-groups&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;PluginGroups&lt;/a&gt; 和 &lt;a href=&quot;https://github.com/alangrainger/obsidian-lazy-plugins&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;LazyPlugins&lt;/a&gt;，前者已经停更两年，并且分组操作窗口小而不直观，后者专注于插件的延迟启动，但在我使用的时候有奇怪的bug。&lt;/p&gt;
 &lt;p&gt;直到我朋友02开发了这款插件，几乎能满足我的所有需求。直观的插件分类管理，可视化的操作，多组别延迟启动。因此我想把它推荐给你们。&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/Obsidian插件测评/Obsidian插件测评-BetterPluginsManager-插件分组、标签管理，插件备注，延迟启动/" />
-        </entry>
-        <entry>
-            <title>
-                Obsidian实现复制时自动上传图片到图床
-                
-            </title>
-            <updated>2025-04-15T22:25:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/Obsidian实现复制时自动上传图片到图床/</id>
-            <content type="html">
-                &lt;h1 id=&quot;obsidian&quot; tabindex=&quot;-1&quot;&gt;Obsidian 实现复制时自动上传图片到图床&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/Obsidian插件测评/Obsidian插件测评-BetterPluginsManager-插件分组、标签管理，插件备注，延迟启动/"/>
+  </entry><entry>
+    <title>Obsidian实现复制时自动上传图片到图床</title>
+    <updated>2025-04-15T22:25:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/Obsidian实现复制时自动上传图片到图床/</id>
+    <content type="html">&lt;h1 id=&quot;obsidian&quot; tabindex=&quot;-1&quot;&gt;Obsidian 实现复制时自动上传图片到图床&lt;/h1&gt;
 &lt;p&gt;&lt;a href=&quot;https://forum-zh.obsidian.md/t/topic/34059/8&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;【QuickAdd脚本】带图复制-自动上传图片到图床 - 经验分享 - Obsidian 中文论坛&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;我新开一个库可以用，但是在主力库里就不行，报错为&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/105-%E6%9E%81%E5%AE%A2/%E5%86%99%E4%BD%9C%E5%B7%A5%E5%85%B7/assets/Pasted%20image%2020240808164552.png&quot; alt=&quot;assets/Pasted image 20240808164552.png&quot; /&gt;&lt;/p&gt;
@@ -2937,19 +2636,13 @@ function copyToClipboard(extrTexts) {
 &lt;p&gt;去调试台看了下，报错 &lt;code&gt;（失败）net::ERR_BLOCKED_BY_ORB&lt;/code&gt;，&lt;s&gt;这是跨域问题&lt;/s&gt;&lt;/p&gt;
 &lt;p&gt;但是都没人说 github 的图片会限制跨域，检查之后发现 &lt;code&gt;https://github.com/dangehub/github2wp/blob/b85405e3ef0c15a3caf57a038a545e0842d43996/_posts/assets/Pasted%20image%2020240806214536.png&lt;/code&gt; 指向的不是图片本身，&lt;code&gt;https://github.com/dangehub/github2wp/blob/b85405e3ef0c15a3caf57a038a545e0842d43996/_posts/assets/Pasted%20image%2020240806214536.png?raw=true&lt;/code&gt; 才是图片本身，替换为这个链接就好了。&lt;/p&gt;
 &lt;p&gt;即用 &lt;code&gt;png?raw=true&lt;/code&gt; 替换 &lt;code&gt;png&lt;/code&gt;&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/Obsidian实现复制时自动上传图片到图床/" />
-        </entry>
-        <entry>
-            <title>
-                Obcsapi-赋予Obsidian在线api能力-拓宽OB的能力边界
-                
-            </title>
-            <updated>2025-04-15T22:24:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/Obcsapi-赋予Obsidian在线api能力-拓宽OB的能力边界/</id>
-            <content type="html">
-                &lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/Obsidian实现复制时自动上传图片到图床/"/>
+  </entry><entry>
+    <title>Obcsapi-赋予Obsidian在线api能力-拓宽OB的能力边界</title>
+    <updated>2025-04-15T22:24:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/Obcsapi-赋予Obsidian在线api能力-拓宽OB的能力边界/</id>
+    <content type="html">&lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
 &lt;p&gt;为什么很多人会纠结用 notion 还是 obsidian？因为 notion 具有强大的在线功能，一旦使用场景超越了单设备，obsidian 用户就不得不面临诸如“同步”、“发布”和“跨设备”的问题。&lt;/p&gt;
 &lt;p&gt;我使用 obsidian 三年有余，尝试了几乎所有同步方式，最终得出结论：目前现成的解决方法不可能得到完美体验（指对标原生在线的笔记应用，如 notion）。&lt;/p&gt;
 &lt;p&gt;因此首先需要厘清自己的需求，再因地制宜去改造 obsidian，这也是 obsidian 最大的优点：客制化潜力巨大（来源于它使用 md 格式文件和它繁荣的插件社区）。&lt;/p&gt;
@@ -3044,7 +2737,7 @@ function copyToClipboard(extrTexts) {
 &lt;p&gt;配置文件中有这样一段：&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;# work wechat 企业微信自建应用
 work_wechat_receiverid: xxxxxxxxxxxxxx # 企业ID
-work_wechat_corpid: xxxxxxxxxxxxxx &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#企业ID&quot;&gt;#企业ID&lt;/a&gt;
+work_wechat_corpid: xxxxxxxxxxxxxx &lt;a class=&quot;tag&quot; data-content=&quot;#企业ID&quot;&gt;#企业ID&lt;/a&gt;
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;可以看到第一个 &lt;code&gt;receiverid&lt;/code&gt; 的备注也是企业 id，这明显是错误的，实际上这一行不应该被配置，而是要被注释留空，原因是见此文：&lt;a href=&quot;https://developer.work.weixin.qq.com/community/question/detail?content_id=16321548993000405078&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;个人开发者的receiveid填什么？ - 开发者社区 - 企业微信开发者中心&lt;/a&gt;，即&lt;/p&gt;
 &lt;blockquote&gt;
@@ -3054,19 +2747,13 @@ work_wechat_corpid: xxxxxxxxxxxxxx &lt;a class=&quot;tag&quot; onclick=&quot;tog
 &lt;p&gt;同时文档中也没有给出回调 api 的地址，而它应该这么填写&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/Obsidian/assets/img-20250212223540415.png&quot; alt=&quot;assets/img-20250212223540415.png|assets/Pasted image 20241219201940.png&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;即 &lt;code&gt;obcsapi地址/api/workwechat&lt;/code&gt;&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/Obcsapi-赋予Obsidian在线api能力-拓宽OB的能力边界/" />
-        </entry>
-        <entry>
-            <title>
-                治疗“不会提问”：试试让AI“反向采访”你
-                
-            </title>
-            <updated>2026-01-17T05:44:40Z</updated>
-            <id>https://blog.qudange.top/llm-reverse-interview/</id>
-            <content type="html">
-                &lt;h2 id=&quot;痛点在于“算命”：低效提问的日常困境&quot; tabindex=&quot;-1&quot;&gt;痛点在于“算命”：低效提问的日常困境&lt;/h2&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/Obcsapi-赋予Obsidian在线api能力-拓宽OB的能力边界/"/>
+  </entry><entry>
+    <title>治疗“不会提问”：试试让AI“反向采访”你</title>
+    <updated>2026-12-23T12:44:33Z</updated>
+    <id>https://blog.qudange.top/llm-reverse-interview/</id>
+    <content type="html">&lt;h2 id=&quot;痛点在于“算命”：低效提问的日常困境&quot; tabindex=&quot;-1&quot;&gt;痛点在于“算命”：低效提问的日常困境&lt;/h2&gt;
 &lt;p&gt;我经常在一些技术社群回答问题。最让我头疼的，不是难题，而是这样的提问：&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/AI/assets/9e7d9f7c8ec8114e463c51aea301abb8-1768628650920.webp&quot; alt=&quot;9e7d9f7c8ec8114e463c51aea301abb8-1768628650920.webp&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;这既不高效，也不愉快。但核心问题在于：提问者并非故意隐瞒，他们只是被困在了“自己知道”的语境里，无法向外翻译。&lt;/p&gt;
@@ -3220,19 +2907,13 @@ work_wechat_corpid: xxxxxxxxxxxxxx &lt;a class=&quot;tag&quot; onclick=&quot;tog
 ## 现在开始（通用开场白）
 请根据我接下来的真实输入，从用户提供的想法、问题或目标出发，提出第一轮采访问题。保持中性、通用，适用于任何领域，不假设用户的想法类型。
 &lt;/code&gt;&lt;/pre&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/llm-reverse-interview/" />
-        </entry>
-        <entry>
-            <title>
-                用css让obsidian中的扫描黑白文档融入笔记背景
-                
-            </title>
-            <updated>2025-04-18T02:00:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/用css让obsidian中的扫描黑白文档融入笔记背景/</id>
-            <content type="html">
-                &lt;p&gt;从&lt;a href=&quot;https://discord.com/channels/686053708261228577/1283153363864911982/1283153363864911982&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;• Discord | &amp;quot;Diff geom notes :D&amp;quot; | Obsidian Members Group (OMG)&lt;/a&gt;学习到的小技巧&lt;/p&gt;
+</content>
+    <link href="https://blog.qudange.top/llm-reverse-interview/"/>
+  </entry><entry>
+    <title>用css让obsidian中的扫描黑白文档融入笔记背景</title>
+    <updated>2025-04-18T02:00:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/用css让obsidian中的扫描黑白文档融入笔记背景/</id>
+    <content type="html">&lt;p&gt;从&lt;a href=&quot;https://discord.com/channels/686053708261228577/1283153363864911982/1283153363864911982&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;• Discord | &amp;quot;Diff geom notes :D&amp;quot; | Obsidian Members Group (OMG)&lt;/a&gt;学习到的小技巧&lt;/p&gt;
 &lt;p&gt;新建一个css文件：&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;.has-scan img {
     mix-blend-mode : multiply
@@ -3269,19 +2950,13 @@ cssclasses: has-scan
 &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;这种方式特别适合扫描产生的黑白线稿图片。&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/用css让obsidian中的扫描黑白文档融入笔记背景/" />
-        </entry>
-        <entry>
-            <title>
-                我维护了一个obsidian示例库，分享了我的obsidian工作流
-                
-            </title>
-            <updated>2025-04-18T02:00:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/我维护了一个obsidian示例库，分享了我的obsidian工作流/</id>
-            <content type="html">
-                &lt;p&gt;我使用obsidian也有很长时间了，有时候也有朋友会问我，你是如何使用obsidian的，于是我制作了这个示例库，里面有我的一些常用插件与脚本，如果你还没有总结出独属于你的obsidian工作流，或许它会有一点价值。&lt;/p&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/用css让obsidian中的扫描黑白文档融入笔记背景/"/>
+  </entry><entry>
+    <title>我维护了一个obsidian示例库，分享了我的obsidian工作流</title>
+    <updated>2025-04-18T02:00:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/我维护了一个obsidian示例库，分享了我的obsidian工作流/</id>
+    <content type="html">&lt;p&gt;我使用obsidian也有很长时间了，有时候也有朋友会问我，你是如何使用obsidian的，于是我制作了这个示例库，里面有我的一些常用插件与脚本，如果你还没有总结出独属于你的obsidian工作流，或许它会有一点价值。&lt;/p&gt;
 &lt;p&gt;使用方法也很简单：&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;打开网址：&lt;a href=&quot;https://github.com/dangehub/aqu_ob_share&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;dangehub/aqu_ob_share: Share my Obsidian techniques&lt;/a&gt;&lt;/li&gt;
@@ -3289,19 +2964,13 @@ cssclasses: has-scan
 &lt;li&gt;解压此压缩包后，在obsidian中打开它&lt;/li&gt;
 &lt;li&gt;具体细节请见库中&lt;code&gt;README.md&lt;/code&gt;，也就是用obsidian打开它之后根目录的那篇笔记。&lt;/li&gt;
 &lt;/ol&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/我维护了一个obsidian示例库，分享了我的obsidian工作流/" />
-        </entry>
-        <entry>
-            <title>
-                口播剪辑工作流探索
-                
-            </title>
-            <updated>2025-04-18T02:00:00.000Z</updated>
-            <id>https://blog.qudange.top/多媒体制作/口播剪辑工作流探索/</id>
-            <content type="html">
-                &lt;p&gt;在产品介绍、课程录制类型的视频制作中，有一个绕不开的问题就是如何让视频更紧凑。要解决这个问题，无非两条路：前期保证一次成型或者后期剪辑。&lt;/p&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/我维护了一个obsidian示例库，分享了我的obsidian工作流/"/>
+  </entry><entry>
+    <title>口播剪辑工作流探索</title>
+    <updated>2025-04-18T02:00:00.000Z</updated>
+    <id>https://blog.qudange.top/多媒体制作/口播剪辑工作流探索/</id>
+    <content type="html">&lt;p&gt;在产品介绍、课程录制类型的视频制作中，有一个绕不开的问题就是如何让视频更紧凑。要解决这个问题，无非两条路：前期保证一次成型或者后期剪辑。&lt;/p&gt;
 &lt;p&gt;如果想节省后期功夫，前期就要写好逐字稿，并且保证实际录制时不能出现太多差错，诸如无意义的停顿和“嗯、啊、哦、呃、然后”等口头词的频繁出现。这对前期的准备工作量与演讲者的演讲能力提出了较高的要求。&lt;/p&gt;
 &lt;p&gt;如果前期粗糙制作，后期的工作量就会增大。后期需要将这些没有意义的部分全部剪辑掉，完全依赖水磨功夫。因此我想找到一个能极大节省这种水磨功夫的工具。&lt;/p&gt;
 &lt;p&gt;剪映有一个很好用的功能叫智能剪口播，能做到：&lt;/p&gt;
@@ -3329,7 +2998,7 @@ cssclasses: has-scan
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;不过我也看到有人和我有同样的想法：&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/mli/autocut/issues/84&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;请问有没有选项可以做到一字一断呢 · Issue &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#84&quot;&gt;#84&lt;/a&gt; · mli/autocut&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/mli/autocut/issues/84&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;请问有没有选项可以做到一字一断呢 · Issue &lt;a class=&quot;tag&quot; data-content=&quot;#84&quot;&gt;#84&lt;/a&gt; · mli/autocut&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;同时也有网友找到了可能有帮助的项目：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&quot;https://github.com/linto-ai/whisper-timestamped&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;linto-ai/whisper-timestamped：具有字级时间戳和置信度的多语言自动语音识别 --- linto-ai/whisper-timestamped: Multilingual Automatic Speech Recognition with word-level timestamps and confidence&lt;/a&gt;&lt;/li&gt;
@@ -3337,19 +3006,13 @@ cssclasses: has-scan
 不过既没有集成，也没有图形界面。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;目前来看，成熟的工具可能只有剪映。&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/多媒体制作/口播剪辑工作流探索/" />
-        </entry>
-        <entry>
-            <title>
-                Anyblock插件入门
-                
-            </title>
-            <updated>2025-04-15T22:25:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/Anyblock插件入门/</id>
-            <content type="html">
-                &lt;h1 id=&quot;插件简介&quot; tabindex=&quot;-1&quot;&gt;插件简介&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/多媒体制作/口播剪辑工作流探索/"/>
+  </entry><entry>
+    <title>Anyblock插件入门</title>
+    <updated>2025-04-15T22:25:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/Anyblock插件入门/</id>
+    <content type="html">&lt;h1 id=&quot;插件简介&quot; tabindex=&quot;-1&quot;&gt;插件简介&lt;/h1&gt;
 &lt;p&gt;Anyblock是一个【无语法、可扩展、灵活强大、多平台】 的 Markdown 块扩展渲染插件。能实现无语法入侵的前提下，为obsidian实现更多渲染效果，例如表格、折叠、滚动、思维导图等。&lt;/p&gt;
 &lt;h1 id=&quot;官方文档&quot; tabindex=&quot;-1&quot;&gt;官方文档&lt;/h1&gt;
 &lt;p&gt;作者的博客： &lt;a href=&quot;https://linczero.github.io/MdNote_Public/ProductDoc/AnyBlock/README.show.html&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;README | Linc 的小站&lt;/a&gt;&lt;/p&gt;
@@ -3426,19 +3089,13 @@ cssclasses: has-scan
 - 10
 &lt;/code&gt;&lt;/pre&gt;
 &lt;h4 id=&quot;img-src-img-user-107-e6-88-91-e7-9-a-84-e5-88-9-b-e4-bd-9-c-e6-96-87-e5-ad-97-e5-8-d-9-a-e5-ae-a2-e5-8-f-91-e5-b8-83-obsidian-assets-pasted-20image-2020241003194039-png-alt-assets-pasted-image-20241003194039-png&quot; tabindex=&quot;-1&quot;&gt;效果展示：&lt;img src=&quot;https://blog.qudange.top/img/user/107-%E6%88%91%E7%9A%84%E5%88%9B%E4%BD%9C/%E6%96%87%E5%AD%97/%E5%8D%9A%E5%AE%A2%E5%8F%91%E5%B8%83/Obsidian/assets/Pasted%20image%2020241003194039.png&quot; alt=&quot;assets/Pasted image 20241003194039.png&quot; /&gt;&lt;/h4&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/Anyblock插件入门/" />
-        </entry>
-        <entry>
-            <title>
-                把Obsidian发布为网页的各种方式探索
-                
-            </title>
-            <updated>2025-10-05T21:19:00.000Z</updated>
-            <id>https://blog.qudange.top/Obsidian/把Obsidian发布为网页的各种方式探索/</id>
-            <content type="html">
-                &lt;h1 id=&quot;obsidian&quot; tabindex=&quot;-1&quot;&gt;Obsidian发布方式汇总&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/Anyblock插件入门/"/>
+  </entry><entry>
+    <title>把Obsidian发布为网页的各种方式探索</title>
+    <updated>2025-10-05T21:19:00.000Z</updated>
+    <id>https://blog.qudange.top/Obsidian/把Obsidian发布为网页的各种方式探索/</id>
+    <content type="html">&lt;h1 id=&quot;obsidian&quot; tabindex=&quot;-1&quot;&gt;Obsidian发布方式汇总&lt;/h1&gt;
 &lt;table&gt;
 &lt;thead&gt;
 &lt;tr&gt;
@@ -3541,7 +3198,7 @@ cssclasses: has-scan
 &lt;h2 id=&quot;obsiflask&quot; tabindex=&quot;-1&quot;&gt;Obsiflask&lt;/h2&gt;
 &lt;div class=&quot;transclusion internal-embed is-loaded&quot;&gt;&lt;div class=&quot;markdown-embed&quot;&gt;
 &lt;ul&gt;
-&lt;li&gt;13:54 &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#Obsidian插件&quot;&gt;#Obsidian插件&lt;/a&gt;  一个把Obsidian发布到网上的新工具，类似obcsapi ， &lt;a href=&quot;https://github.com/bahleg/OBSIFLASK&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;bahleg/OBSIFLASK: Simple web service for Obsidian vaults&lt;/a&gt;，目前主打功能是编辑、搜索、支持excalidraw&lt;/li&gt;
+&lt;li&gt;13:54 &lt;a class=&quot;tag&quot; data-content=&quot;#Obsidian插件&quot;&gt;#Obsidian插件&lt;/a&gt;  一个把Obsidian发布到网上的新工具，类似obcsapi ， &lt;a href=&quot;https://github.com/bahleg/OBSIFLASK&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;bahleg/OBSIFLASK: Simple web service for Obsidian vaults&lt;/a&gt;，目前主打功能是编辑、搜索、支持excalidraw&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/div&gt;&lt;/div&gt;
 &lt;h1 id=&quot;采用第三方服务&quot; tabindex=&quot;-1&quot;&gt;采用第三方服务&lt;/h1&gt;
@@ -3554,19 +3211,13 @@ cssclasses: has-scan
 &lt;li&gt;……&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;如果你想探索那些没有上架官方市场的插件，可以在github搜索obsidian，然后去topics里面查看，印象中前5页就有好几个发布用的项目。&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/Obsidian/把Obsidian发布为网页的各种方式探索/" />
-        </entry>
-        <entry>
-            <title>
-                如何在安卓设备上用tasker实现ai总结b站视频（ios同理）
-                
-            </title>
-            <updated>2025-11-06T11:37:00.000Z</updated>
-            <id>https://blog.qudange.top/tasker-ai-summery-bilibili/</id>
-            <content type="html">
-                &lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/Obsidian/把Obsidian发布为网页的各种方式探索/"/>
+  </entry><entry>
+    <title>如何在安卓设备上用tasker实现ai总结b站视频（ios同理）</title>
+    <updated>2025-11-06T11:37:00.000Z</updated>
+    <id>https://blog.qudange.top/tasker-ai-summery-bilibili/</id>
+    <content type="html">&lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
 &lt;p&gt;本文中提到的实现方式受到chrome拓展&lt;a href=&quot;https://chromewebstore.google.com/detail/chatgptbox/eobbhoofkanlmddnplfhnmkfbnlhpbbo&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;ChatGPTBox&lt;/a&gt;的启发。&lt;/p&gt;
 &lt;p&gt;原理是通过b站的api获取自动生成的字幕，然后用大语言模型（LLM）来总结字幕，从而获得视频的总结。&lt;/p&gt;
 &lt;p&gt;本工具可以帮助用户总结视频内容，以提高信息获取的速度。&lt;/p&gt;
@@ -3665,19 +3316,13 @@ setGlobal(&#39;cookieString&#39;, result.join(&#39;;&#39;));
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;注：其实这一步理论上只需要&lt;code&gt;SESSDATA&lt;/code&gt;，我为了省事这么写了。&lt;br /&gt;
 格式化得到&lt;code&gt;a=1,b=2,c=3&lt;/code&gt;格式的cookie信息，然后参见上一章完成目标即可。&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/tasker-ai-summery-bilibili/" />
-        </entry>
-        <entry>
-            <title>
-                密码管理器：从bitwarden迁移到keepass
-                
-            </title>
-            <updated>2025-04-15T22:25:00.000Z</updated>
-            <id>https://blog.qudange.top/自托管折腾/密码管理器：从bitwarden迁移到keepass/</id>
-            <content type="html">
-                &lt;h1 id=&quot;bitwarden-keepass&quot; tabindex=&quot;-1&quot;&gt;bitwarden到keepass的迁移&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/tasker-ai-summery-bilibili/"/>
+  </entry><entry>
+    <title>密码管理器：从bitwarden迁移到keepass</title>
+    <updated>2025-04-15T22:25:00.000Z</updated>
+    <id>https://blog.qudange.top/自托管折腾/密码管理器：从bitwarden迁移到keepass/</id>
+    <content type="html">&lt;h1 id=&quot;bitwarden-keepass&quot; tabindex=&quot;-1&quot;&gt;bitwarden到keepass的迁移&lt;/h1&gt;
 &lt;p&gt;bitwarden和keepass同为开源的支持自托管的密码管理器，keepass可以做到无服务端，因此我决定将我的密码库迁移到keepass，但是bitwarden直接导出的备份文件是不能把附件和totp等导入到keepass的，因此我们需要借助第三方项目来完成。&lt;/p&gt;
 &lt;p&gt;项目地址：&lt;a href=&quot;https://hub.docker.com/r/rogsme/bitwarden-to-keepass#&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://hub.docker.com/r/rogsme/bitwarden-to-keepass#&lt;/a&gt;!&lt;/p&gt;
 &lt;p&gt;本项目在github上也有python版本，但是我更喜欢用docker解决这种有运行环境的东西。&lt;/p&gt;
@@ -3760,19 +3405,13 @@ rsync -av --delete &amp;quot;$SOURCE_DIR/&amp;quot; &amp;quot;$DESTINATION_DIR/&
 rsync -av --delete &amp;quot;$DESTINATION_DIR/&amp;quot; &amp;quot;$SOURCE_DIR/&amp;quot;
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;现在采用的备份方法是定期压缩并同步到onedrive，使用1panel自带的备份工具。&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/自托管折腾/密码管理器：从bitwarden迁移到keepass/" />
-        </entry>
-        <entry>
-            <title>
-                在wordpress通过RSS来备份任何平台的信息，打造个人媒体枢纽
-                
-            </title>
-            <updated>2025-04-15T22:24:00.000Z</updated>
-            <id>https://blog.qudange.top/自托管折腾/在wordpress通过RSS来备份任何平台的信息，打造个人媒体枢纽/</id>
-            <content type="html">
-                &lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
+</content>
+    <link href="https://blog.qudange.top/自托管折腾/密码管理器：从bitwarden迁移到keepass/"/>
+  </entry><entry>
+    <title>在wordpress通过RSS来备份任何平台的信息，打造个人媒体枢纽</title>
+    <updated>2025-04-15T22:24:00.000Z</updated>
+    <id>https://blog.qudange.top/自托管折腾/在wordpress通过RSS来备份任何平台的信息，打造个人媒体枢纽/</id>
+    <content type="html">&lt;h1 id=&quot;前言&quot; tabindex=&quot;-1&quot;&gt;前言&lt;/h1&gt;
 &lt;p&gt;当年微博还是一个新兴事物，也并非现在新浪微博的缩写，而是microblog的中文名，而microblog顾名思义就是比blog/博客更轻量级的东西。&lt;/p&gt;
 &lt;p&gt;在书写微博的时候，用户可以更没有压力，不用像写文章一样字斟句酌，而是可以用更口头化的、更肆意的字句来浇胸中块垒。&lt;/p&gt;
 &lt;p&gt;记忆中，新浪博客曾经在个人文字媒体平台中占据了统治地位，而后它又推出了新浪轻博客，再然后才是新浪微博（那时候腾讯还有一个腾讯微博……）&lt;/p&gt;
@@ -3815,9 +3454,7 @@ rsync -av --delete &amp;quot;$DESTINATION_DIR/&amp;quot; &amp;quot;$SOURCE_DIR/&
 &lt;li&gt;Friends Mastodon-like Interface：friends的拓展插件，其实是一个仿mastodon的主题&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;在安装完以上插件后，你的wordpress就可以当做一个mastodon来使用了。&lt;/p&gt;
-
-            </content>
-            <link href="https://blog.qudange.top/自托管折腾/在wordpress通过RSS来备份任何平台的信息，打造个人媒体枢纽/" />
-        </entry>
-</feed>
+</content>
+    <link href="https://blog.qudange.top/自托管折腾/在wordpress通过RSS来备份任何平台的信息，打造个人媒体枢纽/"/>
+  </entry></feed>
 
